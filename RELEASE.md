@@ -25,3 +25,8 @@ https://huggingface.co/datasets/CreativeGeek/rx-pages under CC BY-NC-SA 4.0.
 
 Not in this tree: the .docx/.pdf manuscript sources, and the two judging sheets,
 which ship with the manuscript as supplementary files.
+
+Reproduce the confidence intervals (10,000-resample cluster bootstrap over
+whole prescriptions):
+
+    python3 evaluation/rev3_analysis.py  # writes out/rev3_analysis.json

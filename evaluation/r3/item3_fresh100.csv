@@ -1,0 +1,270 @@
+index,name,instructions,category,evidence
+5,Bi-Profenid,قرص عند اللزوم,outside62,ingredient: ketoprofen
+6,Colospasmin,1 شريط، قرص كل 12 ساعة قبل الأكل,outside62,ingredient: mebeverine
+7,Scopinal,1 شريط، قرص 3 مرات يوميا قبل الأكل,outside62,"spelling variant of sominal, substance: phenobarbitone"
+8,Anazol,1 شريط، قرص 3 مرات يوميا بعد الأكل,outside62,"spelling variant of danazol, substance: danazol"
+10,Dormival,2 كبسولة قبل النوم بساعة,combination,HUMULUS LUPULUS EXTRACT+VALERIANA EXTRACT
+12,Betaserc,قرص كل 12 ساعة,outside62,ingredient: betahistine
+13,Olyview,بخاخة للفم 3 مرات يوميا,other,no catalogue product with this name
+15,Cefzim,2 فيال، تحل في 4 سم ثم 2 سم عضل كل 12 ساعة بعد عمل اختبار حساسية,outside62,ingredient: ceftazidime
+16,Nanazoxide,قرص صباحا ومساء بعد الأكل (في حالة الإسهال),outside62,"spelling variant of nanazoxid, substance: nitazoxanide"
+17,Evastine,قرص مساء (لحساسية الحلق),outside62,ingredient: ebastine
+20,Novaldol,قرص يوميا 3 مرات بعد الأكل (للحمى),other,no catalogue product with this name
+21,Epidron,حقن عضل عند اللزوم كل 24 ساعة (عند ضيق التنفس),outside62,ingredient: dexamethasone sodium phosphate
+23,Vitacid C,حبة واحدة يوميا,outside62,"ingredient: vitamin b complex, vitamin c"
+24,Vit D3,حبة واحدة يوميا,other,no catalogue product with this name
+26,Depovit B12,حقنة عضل كل 3 أيام,outside62,ingredient: hydroxocobalamin
+27,Arythrex,قرص كل 12 ساعة,outside62,ingredient: celecoxib
+28,Alphintern,قرص قبل الأكل بساعة 3 مرات,combination,CHYMOTRYPSIN+TRYPSIN
+29,Remeron,1/2 قرص قبل النوم مساء,outside62,ingredient: mirtazapine
+30,Haemojet,3 أمبولات تضاف على 250 سم محلول ملح وريد ببطء كل يومين,outside62,"ingredient: ferric hydroxide polymaltose, iron"
+31,Avil,أمبول يضاف على 250 سم محلول ملح وريد ببطء,outside62,ingredient: pheniramine
+32,B-Com,أمبول يضاف على 250 سم محلول ملح وريد ببطء,outside62,ingredient: vitamin b complex
+33,Medexaflam,حقنة عضل يوميا,outside62,ingredient: meloxicam
+34,Dantrelax,كبسولة مساء,outside62,ingredient: dantrolene
+35,Recoxibright,قرص كل 24 ساعة,outside62,ingredient: etoricoxib
+36,Diginorm,قرص 3 مرات يوميا وسط الأكل,combination,spelling variant of digenorm (PAPAIN+PEPSIN+SANZYME 3500)
+37,Eucarbon,قرص مرتين يوميا بعد الأكل,combination,CHARCOAL+FENNEL OIL+PEPPERMINT OIL+RHUBARB+SENNA+SULPHUR
+38,Duspatalin,كبسولة مرتين يوميا قبل الأكل,outside62,ingredient: mebeverine
+39,Atarax,حبة عند النوم,outside62,ingredient: hydroxyzine hydrochloride
+40,Cetirizine,حبة صباحا مرة يوميا,outside62,ingredient: cetirizine
+41,Fucicort,مرتين يوميا,combination,BETAMETHASONE+FUCIDIC ACID
+43,Oflam,3 مرات يوميا,outside62,"ingredient: , diclofenac potassium"
+45,Alphintern,قرص كل 12 ساعة يوميا,combination,CHYMOTRYPSIN+TRYPSIN
+46,Caltonex,قرص بعد الغداء,combination,CALCIUM+VITAMIN D3+MAGNESIUM+ZINC
+47,Methyltechno,لزقة على اللسان يوميا,outside62,ingredient: methylcobalamin
+48,Betaserc,قرص في اليوم,outside62,ingredient: betahistine
+49,Levohistam,قرص ليلا,outside62,ingredient: levocetirizine
+51,Nexium,قرص قبل الفطار بساعتين,outside62,ingredient: esomeprazole
+52,Navidoxine,قرص صباحا وقرص مساء,combination,MECLIZINE+VITAMIN B6
+53,Granitryl,قرص قبل الغداء,outside62,ingredient: granisetron
+54,Allzyme,قرص قبل الغداء وقرصين قبل العشاء,other,no catalogue product with this name
+56,Anti-Cox II,قرص بعد العشاء,outside62,ingredient: meloxicam
+57,Dulvin,قرص بعد الفطار,other,no catalogue product with this name
+58,Conventin,كبسولة مساء,outside62,ingredient: gabapentin
+59,Diclopro,قرص بعد الغداء,outside62,"ingredient: diclofenac diethylamine, diclofenac potassium, diclofenac potassium 50 mg"
+60,D-Dep,قرص بعد الإفطار,combination,CHOLECALCIFEROL(VITAMIN D3)+VITAMIN K2 | VITAMIN D3+VITAMIN K2 | VITAMIN D3+VITAMIN K2+DHA
+61,Moventor,قرص بعد الإفطار,outside62,ingredient: undenatured collagen type ii-hyaluronic acid -boron
+62,Axomyelin,قرص بعد العشاء,combination,spelling variant of axomyellin (ALPHA LIPOIC ACID+BENFOTIAMINE+PYRIDOXIN)
+63,Karbalta,كبسولة بعد العشاء,outside62,ingredient: duloxetine
+64,Thumb wrist brace,,other,no catalogue product with this name
+65,Allzyme,قرص مرتين يوميا,other,no catalogue product with this name
+66,Etoricoxib,قرص مرة يوميا,outside62,"spelling variant of etoricox, substance: etoricoxib"
+67,Frost,,combination,CHONDROITIN+GLUCOSAMINE+METHYL SULPHONYL METHANE | MENTHOL+CHAMOMILE+LAVENDER+PROPYLENE GLYCOL+GLYCERIN | RACEMIC MENTOLIS+CHAMOMILE EXTRACT+PROPYLENE GLYCOL+GLYCERIN
+68,Stugeron,قرص 3 مرات يوميا,outside62,ingredient: cinnarizine
+69,Cervitam,كبسولة كل 12 ساعة,combination,PIRACETAM+VINCAMINE
+70,Depovit B12,حقن عضل كل 3 أيام,outside62,ingredient: hydroxocobalamin
+71,Texacort,دهان 3 مرات يوميا لمدة 5 أيام,outside62,ingredient: hydrocortisone butyrate
+72,Cal-Mag,قرص بعد الإفطار,combination,CALCIUM CARBONATE+VITAMIN D3+MAGNESIUM | CALCIUM CITRATE+MAGNESIUM CITRATE+VIT. D3  1000 IU+VIT. K2 - MK7  25 MCG | CALCIUM+MAGNESIUM
+73,Irovast,قرص بعد الغداء,combination,FERROUS BISGLYICINATE+VITAMIN C
+74,Biovit B12,كل أسبوع,other,no catalogue product with this name
+75,Topigent,غسول مرة يوميا,outside62,"spelling variant of optigent, substance: gentamicin"
+76,Soft Line,مرطب مرتين يوميا,other,no catalogue product with this name
+77,Isoromyderm,مساءً دهان على الحبوب لمدة ساعة,combination,ERYTHROMYCIN+ISOTRETINOIN
+78,Anistrey,7.5 (1x1)، 6 (1x1)، 5 (1x1),other,no catalogue product with this name
+79,Nanazoxid,10 (1x2)، 7.5 (1x2)، 6 (1x1),outside62,ingredient: nitazoxanide
+81,Wetdon,كل 8 ساعات,other,no catalogue product with this name
+83,Mucosol Pediatric,4 سم 3 مرات يوميا لمدة 5 أيام,other,no catalogue product with this name
+84,Thiotacid Compound,قرص قبل الفطار والعشاء بنصف ساعة,combination,THIOCTIC ACID(ALPHA LIPOIC ACID)+VITAMIN B1+VITAMIN B12
+85,Praxilene SR,قرص الفطار والعشاء,outside62,"spelling variant of praxilene, substance: naftidrofuryl"
+86,Milga Max,قرص بعد الغداء,combination,VITAMIN B6+VITAMIN B12+BENFOTIAMINE+MAGNESIUM+CO-ENZYME Q10
+87,Dapaplex,قرص بعد الغداء,other,no catalogue product with this name
+88,Glaptivia Plus,قرص الفطار والعشاء,combination,METFORMIN+SITAGLIPTIN
+91,Dispercam,قرص بعد الفطار يوميا,outside62,ingredient: piroxicam
+92,Mucotec,كبسولة كل 8 ساعات,outside62,ingredient: erdosteine
+93,Downoprazol,كبسولة على الريق صباحا,combination,OMEPRAZOLE+SODIUM BICARBONATE
+94,Netlook,كبسولة بعد الغداء,outside62,ingredient: isotretinoin
+95,Cikatro,دهان مساء,outside62,"spelling variant of katro, substance: "
+96,Ebamoist,دهان مرطب للجلد,combination,DIMETHICONE+PANTHENOL+ZINC OXIDE+GLYCERIN+ALOE VERA+PAPAYA+HONEY+ALLANTOIN+VITAMIN E
+98,Ambezim,قرص 3 مرات,combination,CHYMOTRYPSIN+TRYPSIN
+99,Neuroton,قرص كل 12 ساعة,combination,FOLIC ACID+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12 | VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12
+100,Foradil,كبسولة للشفط 3 مرات,outside62,ingredient: formoterol fumarate
+101,Spiriva,كبسولة للشفط كل 24 ساعة (شريط واحد),outside62,"ingredient: , tiotropium bromide"
+102,Miflonide,2 كبسولة للشفط صباحا و 2 كبسولة للشفط مساء، الغرغرة بالماء بعد الاستعمال,outside62,ingredient: budesonide
+104,Lasilactone,نصف قرص على الريق يوميا,combination,FUROSEMIDE+SPIRONOLACTONE
+105,Methabiogen,قرص كل 24 ساعة صباحا,outside62,ingredient: dexamethasone
+106,Trimed Flu,قرص مرتين يوميا,combination,LORATADINE+PARACETAMOL(ACETAMINOPHEN)+PSEUDOEPHEDRINE
+107,Meramerix,قرص كل 24 ساعة,outside62,ingredient: moxifloxacin
+108,Orchinohist,قطرة بالعين مرة يوميا لمدة أسبوع,outside62,ingredient: alcaftadine
+109,Co-Avazir,قطرة بالعين مرتين يوميا لمدة أسبوعين,combination,DEXAMETHASONE+TOBRAMYCIN
+110,Pabal,,outside62,ingredient: carbetocin
+111,Cytotec,4 أقراص,outside62,ingredient: misoprostol
+112,Inderal,قرص 3 مرات بعد الأكل,outside62,ingredient: propranolol
+113,Primrose Plus,كبسولة بعد العشاء,combination,EVENING PRIMROSE OIL+VITAMIN E
+115,Bronchicum,ملعقتين كبار كل 8 ساعات,outside62,"ingredient: ivy leaf extract, thyme fluid extract"
+117,Powercaps,كبسولة 3 مرات يوميا,other,no catalogue product with this name
+118,Liver Albumin Plus,كبسولة بعد الفطار والعشاء,outside62,ingredient: liver support formula
+119,Arcalion,2 قرص بعد الغداء يوميا,outside62,ingredient: sulbutiamine
+121,Depovit B12,عضل يوم بعد يوم,outside62,ingredient: hydroxocobalamin
+122,Isopto Maxitrol,نقطة للعين مرتين يوميا لمدة 5 أيام,combination,DEXAMETHASONE+NEOMYCIN SULPHATE+POLYMYXIN B SULPHATE
+123,Reniclair,بخاخة للأنف مرتين يوميا,combination,GLYCEROL+HPMC+EUCALYPTUS OIL+ROSEMARY+THYME+MENTHOL
+124,Ferrotonic,قرص كل 12 ساعة,combination,spelling variant of ferrotron (IRON+ZINC+COPPER+MOLYBDENUM+VITAMIN B1+V)
+125,Pronto,كيس على كوب ماء مرة واحدة بالنهار,combination,CAFFEINE+PARACETAMOL(ACETAMINOPHEN) | PROTEIN+CALCIUM+IRON+VITAMIN C+VITAMIN D3
+128,Ranitak,قرص بعد العشاء يوميا,outside62,ingredient: ranitidine
+130,Ambezim,قرص قبل الأكل,combination,CHYMOTRYPSIN+TRYPSIN
+131,Velosef,حبة كل 12 ساعة,outside62,ingredient: cephradine
+132,Dexpanthenol,,outside62,ingredient: dexapanthenol
+134,Cutivate,,outside62,ingredient: fluticasone propionate
+135,Tavegyl,,outside62,ingredient: clemastine
+136,Remowax,1 × 7,outside62,ingredient: carbamide peroxide
+137,Vascular,قرص 1 × 2,outside62,ingredient: isoxsuprine
+138,Bi Profenid,لبوس عند اللزوم,outside62,ingredient: ketoprofen
+139,Ultra Calce,قرص يوميا,combination,ASCORBIC ACID+BORON AAC+CALCIUM CARBONATE+CHOLECALCIFEROL+HORSETAIL EXTAX+IPRIFLAVONE+LYSINE+MAGNESI
+140,Vitaferrol,1 × 2,combination,FOLIC ACID+IRON+MANGANESE+VITAMIN B12+VITAMIN C+ZINC | IRON+NICOTINAMIDE+PANTHENOL+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12
+141,Neurobion,,combination,VITAMIN B1+VITAMIN B6+VITAMIN B12
+143,Livial,قرص يوميا,outside62,ingredient: tibolone
+144,Anti-Cox II,مرة مساء,outside62,ingredient: meloxicam
+145,Escita,مرة مساء,outside62,ingredient: escitalopram
+146,Amipride,مرة مساء,outside62,ingredient: amisulpride
+147,Zolam,مرة مساء,outside62,ingredient: alprazolam
+148,Selenium ACE,قرص بعد الغداء,combination,SELENIUM+VITAMINS (A-C-E) | VITAMIN A+VITAMIN E+VITAMIN C+SELENIUM
+149,Haemoton,كبسولة بعد العشاء,combination,COPPER+FERROUS FUMARATE+FOLIC ACID+MANGANESE+VITAMIN B12+VITAMIN C
+150,Tebonina Forte,قرص بعد الفطار,outside62,ingredient: ginkgo biloba
+151,Ospamox,قرص بعد الفطار وبعد العشاء,matching_brand_missing,substance covered but this brand is not in the layer: amoxicillin
+153,Elonda,نصف قرص كل 12 ساعة,outside62,ingredient: cabergoline
+155,Klenva,تشطيف مهبلي,combination,ALUM+CHAMOMILE EXTRACT+THYMOL+MENTHOL+METHYL PARABEN+CITRIC ACID
+156,Tabunex,بخة مرة كل 12 ساعة,outside62,ingredient: mometasone furoate
+157,Evastine,حباية بعد العشاء,outside62,ingredient: ebastine
+158,Dolabactin,حباية بعد الغداء,outside62,ingredient: moxifloxacin
+159,Ferrotron,كبسولة بعد الغداء,combination,IRON+ZINC+COPPER+MOLYBDENUM+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12+FOLIC ACID+BIOTIN+VITAMIN C
+160,Dexamethasone,حقنة عضل كل 12 ساعة,outside62,"ingredient: dexamethasone, dexamethasone sodium phosphate"
+161,Dalacin,دهان مرة يوميا,outside62,ingredient: clindamycin
+163,Zithrocin,قرص كل يوم,matching_spelling,"spelling variant of azithromycin, substance covered: azithromycin"
+164,All-Vent,ملعقة 3 مرات يوميا,combination,BROMHEXINE+GUAIFENESIN+MENTHOL+TERBUTALINE
+165,Apidone,,combination,CHLORPHENIRAMINE+DEXAMETHASONE
+166,Etaphylline Adult,لبوسة عند اللزوم,other,no catalogue product with this name
+167,Cosamine,دهان مرتين يوميا,combination,GLUCOSAMINE SULFATE+CHONDROITIN SULFATE+MSM+MENTHOL+CLOVE OIL+CAMPHOR+GINGER+GINKO BILOBA+WILLOW BAR
+168,Diacerein,كبسولة مرتين يوميا (30 كبسولة),outside62,ingredient: diacerein
+169,Flector,كبسولة مرتين يوميا (20 كبسولة),outside62,"ingredient: diclofenac epolamine, diclofenac sodium"
+170,Anti-Cox II,قرص يوميا,outside62,ingredient: meloxicam
+171,PK-Merz,قرص مرتين يوميا,outside62,ingredient: amantadine
+173,Kellagon,كبسولة مرتين يوميا,combination,CYMBOPOGON PROXIMUS+KHELLIN | HALFA BAR EXTRACT+KHELLIN
+174,Cardura,,outside62,ingredient: doxazosin
+175,Cefotax,حقنة عضل كل 24 ساعة,outside62,ingredient: cefotaxime
+177,Conjyclear Forte,,outside62,ingredient: olopatadine
+178,Artelac,قطرة للعين,outside62,ingredient: hydroxypropyl methylcellulose
+179,Biodroxil,كبسولة كل 12 ساعة,outside62,ingredient: cefadroxil
+180,Mucogel,ملعقة كبيرة 3 مرات يوميا,combination,ALUMINIUM HYDROXIDE+MAGNESIUM HYDROXIDE+OXETHAZINE
+181,Petro,,combination,CAFFEINE+DROTAVERINE+PARACETAMOL(ACETAMINOPHEN)
+182,Flumox,عضل يوميا,combination,AMOXICILLIN+FLUCLOXACILLIN
+184,Arcalion Forte,قرص صباحا,outside62,ingredient: sulbutiamine
+186,Arcalion,قرص مرتين في اليوم,outside62,ingredient: sulbutiamine
+188,Flopadex,كبسولة يوميا,outside62,ingredient: silodosin
+189,Vesicare,قرص يوميا,outside62,ingredient: solifenacin succinate
+190,Quinabiotic,قرص يوميا,outside62,ingredient: gemifloxacin
+191,Duricef,كبسولة كل 12 ساعة,outside62,"ingredient: cefadroxil, cefadroxil monohydrate"
+192,Oflam,قرص 3 مرات بعد الأكل,outside62,"ingredient: , diclofenac potassium"
+196,Sulbin,4 فيال، حقنة بالعضل كل 12 ساعة,combination,AMPICILLIN+SULBACTAM
+197,Primperan,1 سم عضل عند اللزوم,outside62,ingredient: metoclopramide
+198,Dextrose in Saline,400 سم بالوريد بالتنقيط الآن,other,no catalogue product with this name
+199,Folicap,مساء,outside62,ingredient: folic acid
+200,Utrocare,كبسولة صباحا ومساء,outside62,ingredient: progesterone
+201,Buscopan,عند اللزوم,combination,DIPYRONE(METAMIZOLE)+HYOSCINE | HYOSCINE+PARACETAMOL(ACETAMINOPHEN)
+202,Galvus Met,قرص قبل الأكل,combination,METFORMIN HYDROCHLORIDE+VILDAGLIPTIN
+205,Sparcin,2 قرص أول يوم ثم قرص كل 24 ساعة,outside62,ingredient: sparfloxacin
+206,Urivin,فوار على نصف كوب ماء قبل الأكل,combination,ATROPINE SULPHATE+COLCHICINE+KHELLIN+PIPERAZINE | COLCHICINE+KHELLIN+PIPERAZINE
+207,Tavegyl,ملعقة صغيرة مرتين,outside62,ingredient: clemastine
+208,Ceclor,5 سم مرتين,outside62,ingredient: cefaclor
+209,Ultragriseofulvin,نصف قرص بعد الأكل مرتين,outside62,ingredient: griseofulvin
+210,Cutistad,رش موضعي مرتين,outside62,ingredient: clotrimazole
+211,Quadriderm,دهان مساء,combination,BETAMETHASONE+CLIOQUINOL+GENTAMICIN+TOLNAFTATE
+212,Uricol Plus,كيس 3 مرات,combination,COLCHICINE+KHELLIN+PIPERAZINE CITRATE
+213,Ciprodiazole,قرص مرتين,combination,CIPROFLOXACIN+METRONIDAZOLE
+214,Spasmo-Amrase,قرص 3 مرات,combination,PANCREATIN+PAPAIN+OX-BILE EXTRACT+DIMETHICONE+MEBEVERINE
+215,Visceralgine,لبوسة عند اللزوم,outside62,ingredient: tiemonium methylsulphate
+216,Cymbalta,كبسولة صباحا وظهرا,outside62,ingredient: duloxetine
+217,Centalify,قرص ليلا,outside62,ingredient: aripiprazole
+218,Achtenon,قرص ليلا,outside62,ingredient: biperidene
+219,Aironyl,5 سم 3 مرات,outside62,ingredient: terbutaline
+221,Cefaxon,5 سم حقنة عضل كل 24 ساعة,outside62,"spelling variant of cefaxone, substance: ceftriaxone"
+222,Tamsulin,1 شريط، كبسولة كل مساء,combination,SOLIFENACIN+TAMSULOSIN
+224,Rowatinex,كبسولة كل 8 ساعات,combination,ANETHOL+BORNEOL+CAMPHENE+CINEOLE+ETHAVERINE+FENCHONE+PINENE
+225,Proximol,فوار كل 12 ساعة,combination,HEXAMINE+PIPERAZINE+PROXIMADIOL
+226,Kellagon,كبسولة كل 8 ساعات,combination,CYMBOPOGON PROXIMUS+KHELLIN | HALFA BAR EXTRACT+KHELLIN
+227,Becozyme,حقنة عضل كل 3 أيام,combination,VITAMIN B1+VITAMIN B2+VITAMIN B3+VITAMIN B5+VITAMIN B6
+228,Ferrotron,كبسولة يوميا,combination,IRON+ZINC+COPPER+MOLYBDENUM+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12+FOLIC ACID+BIOTIN+VITAMIN C
+229,Avil,حقنة عند اللزوم,outside62,ingredient: pheniramine
+230,Norditropin,2 وحدة تحت الجلد,outside62,ingredient: somatropin
+232,Seroxat CR,قرص مساء,outside62,ingredient: paroxetine
+233,Zurcal,قرص قبل الفطار (شهر) ثم 20 مجم قرص قبل الفطار (مستمر),matching_brand_missing,substance covered but this brand is not in the layer: pantoprazole
+234,Vibramycin,كبسولة مرتين,outside62,ingredient: doxycycline
+235,Desa,قرص مساء,outside62,ingredient: desloratadine
+236,Oflam,قرص بعد الأكل,outside62,"ingredient: , diclofenac potassium"
+237,Urosolvin,كيس على نصف كوب ماء,combination,spelling variant of urosolvine (ATROPINE SULPHATE+COLCHICINE+PIPERAZINE)
+239,Mentholax,قرص مرتين,combination,PEPPERMINT+SENNA
+240,Spasmo-Amrase,قرص 3 مرات,combination,PANCREATIN+PAPAIN+OX-BILE EXTRACT+DIMETHICONE+MEBEVERINE
+241,Vitamax Plus,كبسولة بعد الغداء,combination,MINERALS+VITAMINS
+243,Midodrine,قرص 3 مرات,outside62,ingredient: midodrine
+244,Feldene,6 أمبول، 2 أمبول في سرنجة واحدة حقن يوميا لمدة 3 أيام,outside62,ingredient: piroxicam
+246,Eucal,دهان 3 مرات يوميا,combination,EUCALYPTUS GLOBULUS+GAULTHERIA PROCUMBENS+SALVIA OFFICINALIS+CASSIA ANGUSTIFOLIA+COLCHICUM+CENTAUREU | EUCALYPTUS OIL+PEPPERMINT OIL+CAMPHOR OIL+COMMON JUNIPER+ARNICA EXTRACT+THYME OIL+CLOVE OIL+CARROT O
+247,Urosolvin,,combination,spelling variant of urosolvine (ATROPINE SULPHATE+COLCHICINE+PIPERAZINE)
+248,Diprofos,حقنة عضل,combination,BETAMETHASONE DIPROPIONATE+BETAMETHASONE SODIUM PHOSPHATE
+251,Soral,,outside62,ingredient: tenoxicam
+252,Genurin,,outside62,ingredient: flavoxate hydrochloride
+253,Rapiflam,,outside62,ingredient: diclofenac potassium
+254,Cerebrolysin,أمبول عضل يوم بعد يوم,outside62,ingredient: cerebrolysin
+256,Flamifast,كيس كل 12 ساعة بعد الأكل,outside62,ingredient: diclofenac potassium
+258,Genurin,,outside62,ingredient: flavoxate hydrochloride
+259,Epimag,,outside62,ingredient: magnesium citrate
+260,Urinex,,combination,ALPHA PINENE+ANETHOL+BETA PINENE+BORNEOL+CAMPHENE+CINEOL+FENCHONEL
+261,Unictam,حقنة عضل كل 12 ساعة,combination,AMPICILLIN+SULBACTAM
+263,Sine Up,4 سم كل 8 ساعات,combination,CHLORPHENIRAMINE+PARACETAMOL(ACETAMINOPHEN)+PHENYLEPHRINE | CHLORPHENIRAMINE+PHENYLEPHRINE
+264,Sinecod,زجاجة، ملعقة كبيرة عند اللزوم,outside62,ingredient: butamirate citrate
+265,Delarex,شريط، قرص واحد مساء,outside62,ingredient: desloratadine
+266,Unasyn,علبة، قرص بعد الأكل كل 12 ساعة,combination,AMPICILLIN+SULBACTAM
+267,Examide,,outside62,ingredient: torsemide
+268,G-Sac,,combination,MILK THISTLE+SELENIUM+VITAMIN E+VITAMIN C+VITAMIN A+GLUTATIONE
+269,Shark Liver Oil,,outside62,ingredient: shark liver oil
+270,Gaptin,كبسولة مرتين يوميا,outside62,ingredient: gabapentin
+271,Neuropatex,كبسولة مساء قبل الأكل,outside62,ingredient: thioctic acid
+272,Medexoflam,شريط، حبة مساء,outside62,"spelling variant of medexaflam, substance: meloxicam"
+273,Librax,قرص قبل الفطار والعشاء بنصف ساعة,combination,CHLORDIAZEPOXIDE+CLIDINIUM BROMIDE
+277,Navidoxine,قرص مرتين يوميا,combination,MECLIZINE+VITAMIN B6
+278,Haemojet,عضل كل 3 أيام,outside62,"ingredient: ferric hydroxide polymaltose, iron"
+279,Biovit B12,عضل كل يومين,other,no catalogue product with this name
+280,Indomethacin,لبوس يوميا مساء,outside62,ingredient: indomethacin
+281,Epicogel,ملعقة كبيرة بعد الأكل,combination,ALUMINIUM HYDROXIDE+DIMETHICONE+MAGNESIUM HYDROXIDE
+282,Zantac,قرص يوميا,outside62,ingredient: ranitidine
+283,Trosyd,دهان موضعي مرتين يوميا,outside62,ingredient: tioconazole
+284,Trivarol,عضل كل ثالث يوم,combination,FOLIC ACID+VITAMIN B1+VITAMIN B6+VITAMIN B12 | VITAMIN B1+VITAMIN B6+VITAMIN B12
+285,Ketrax,ملعقة صباحا كل ثالث يوم,combination,spelling variant of ketra (ALOE VERA+PANTHENOL+BEES WAX+METHYL PARA)
+286,Mosegor,ملعقة قبل الأكل 3 مرات,outside62,ingredient: pizotifen hydrogen maleate
+287,Totavit,ملعقة بعد الغداء بساعة,combination,MULTIVITAMINS+IRON+MANGANESE+COPPER+CHROMIUM+SELENIUM+ZINC+IODINE+MAGNESIUM+POTASSIUM+CHLORID+PHOSPHPOROUS+CALCIUM
+288,Ocumethyl,قطرة 3 مرات,combination,DIPHENHYDRAMINE+NAPHAZOLINE+ZINC SULPHATE
+289,Doxium,,outside62,ingredient: calcium dobesilate
+290,Ruta C,,combination,RUTIN+VITAMIN C
+292,Colona,شريط، قرص قبل الأكل,combination,MEBEVERINE+SULPIRIDE
+293,Gast-Reg,قرص قبل الأكل,outside62,ingredient: trimebutine
+294,Zantac,قرص قبل الفطار,outside62,ingredient: ranitidine
+295,Mixtard,,combination,INSULIN NEUTRAL HUMAN+INSULIN ISOPHANE PROTAMINE HUMAN
+296,Diabetin,,outside62,ingredient: pioglitazone
+298,Ursofalc,,outside62,"spelling variant of ursofalk, substance: ursodeoxycholic acid"
+299,Liverin,,outside62,ingredient: liver support formula
+300,Conadion,,other,no catalogue product with this name
+302,Duphalac,,outside62,ingredient: lactulose
+303,Neuroton,,combination,FOLIC ACID+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12 | VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12
+304,Fluvermal,قرص صباحا ومساء لمدة 3 أيام ويعاد بعد أسبوعين,outside62,ingredient: flubendazole
+305,Enterophar,قرص 3 مرات يوميا,matching_spelling,spelling variant of layer brand: entophar
+306,Visceralgin,قرص 3 مرات يوميا,outside62,"spelling variant of visceralgine, substance: tiemonium methylsulphate"
+307,Theragran-H,,combination,spelling variant of theragran (MULTIVITAMINS+IRON)
+308,Carbimazole,قرص قبل الأكل 3 مرات يوميا,outside62,ingredient: carbimazole
+309,Stablon,قرص قبل الأكل 3 مرات يوميا,outside62,ingredient: tianeptine sodium salt
+311,Nasonex,بخة كل 24 ساعة,outside62,ingredient: mometasone furoate
+312,Evastine,ملعقة صغيرة صباحا,outside62,ingredient: ebastine
+313,Bronchovaxom,كيس يوميا,other,no catalogue product with this name
+314,Theragran-H,قرص مرة يوميا مساء,combination,spelling variant of theragran (MULTIVITAMINS+IRON)
+316,Capozide,قرص قبل الفطار أو نصف قرص قبل الفطار,combination,CAPTOPRIL+HYDROCHLOROTHIAZIDE
+317,Bronchaline,قرص بعد الأكل كل 12 ساعة,combination,spelling variant of bronchalin (EPHEDRINE+HYDROXYZINE+THEOPHYLLINE)
+318,Diprofos,حقنة عضل واحدة,combination,BETAMETHASONE DIPROPIONATE+BETAMETHASONE SODIUM PHOSPHATE
+320,Unasyn,قرص كل 12 ساعة,combination,AMPICILLIN+SULBACTAM
+321,V-Care,تشطيف مهبلي مرتين يوميا,combination,TEE TREE+GLYCERIN+MENTHOL+PANTHENOL+TRICLOSAN+SALICYLIC ACID
+322,Mebo,كريم خارجي مرتين,outside62,"ingredient: , beta-sitosterol"
+323,Alcohol,مسح للسرة يوميا,other,no catalogue product with this name
+325,Synacthen Depot,عضل اليوم,outside62,ingredient: tetracosactide
+326,Norflex,عضل كل يوم لمدة 6 أيام,outside62,ingredient: orphenadrin
+328,Profenazon,كبسولة مرتين يوميا لمدة 5 أيام,combination,spelling variant of profenazone (CHLORZOXAZONE+IBUPROFEN)
+329,Reparil,2 قرص كل 8 ساعات بعد الأكل,combination,AESCIN+DIETHYLAMINE SALICYLATE | MENTHOL+CAMPHOR
+330,Dragonor,كبسولة مرتين يوميا,outside62,ingredient: pregabalin
+332,Alphachymotrypsin,عضل كل يوم لمدة 6 أيام,outside62,ingredient: chymotrypsin
+334,Profenazon,كبسولة 3 مرات يوميا,combination,spelling variant of profenazone (CHLORZOXAZONE+IBUPROFEN)
+335,Ketofan SR,كبسولة مرتين,outside62,ingredient: ketoprofen

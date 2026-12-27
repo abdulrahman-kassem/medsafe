@@ -345,6 +345,77 @@ def write_frequency_sheet(path):
     return n
 
 
+def write_frequency_sheet_118(path):
+    """All 118 development-split items, including those where nothing is stated.
+
+    The second annotator sees every item, so the exclusion decisions the first
+    annotator made can be checked rather than inherited.
+    """
+    rows = json.load(open(ROOT + "/out/test_frozen.json"))["rows"]
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "Instructions"
+    lines = [
+        ("Second frequency annotator, blind", True),
+        ("", False),
+        ("What this sheet is", True),
+        ("All 118 medication items of the rx-pages development split, one row each,", False),
+        ("in the order they appear in the source. Nothing has been filtered out.", False),
+        ("For each row you see the brand name as written and the Arabic instruction.", False),
+        ("", False),
+        ("What you are asked for", True),
+        ("Column D: the frequency the instruction states, using one of the values below.", False),
+        ("Write 'not stated' whenever the instruction does not state one, including when", False),
+        ("it lists times of day or names a schedule with no count. Do not guess from the", False),
+        ("brand, the form or the strength: only the instruction counts.", False),
+        ("", False),
+        ("Allowed values", True),
+        ("once daily", False),
+        ("twice daily", False),
+        ("three times daily", False),
+        ("four times daily", False),
+        ("once weekly", False),
+        ("at night", False),
+        ("not stated", False),
+        ("", False),
+        ("Rules of thumb", True),
+        ("A count beats a time of day: 'قرص يوميا قبل النوم' is once daily, not at night.", False),
+        ("'كل 12 ساعة' is twice daily; 'كل 8 ساعات' is three times daily; 'كل 6 ساعات' is four.", False),
+        ("A single named time of day with no count ('قبل النوم', 'ليلا') is at night.", False),
+        ("A list of times of day ('بعد الفطار والعشاء') states no count: not stated.", False),
+        ("Schedules with no count ('يوم بعد يوم', 'كل 3 أيام') are not stated.", False),
+        ("", False),
+        ("The extractor's prediction, the first annotator's labels and the rule-derived", False),
+        ("labels are all withheld from this sheet.", False),
+    ]
+    for i, (text, bold) in enumerate(lines, start=1):
+        c = ws.cell(row=i, column=1, value=text)
+        c.font = Font(bold=bold, size=13 if i == 1 else 11)
+    ws.column_dimensions["A"].width = 95
+
+    ws2 = wb.create_sheet("Items")
+    ws2.append(["item_id", "brand name as written", "Arabic instruction", "frequency (fill in)"])
+    for c in ws2[1]:
+        c.font = Font(bold=True)
+        c.fill = HEADER_FILL
+    for i, r in enumerate(rows, start=1):
+        ws2.append(["T%03d" % i, r["name"], r["instructions"], ""])
+    ws2.column_dimensions["A"].width = 8
+    ws2.column_dimensions["B"].width = 26
+    ws2.column_dimensions["C"].width = 60
+    ws2.column_dimensions["D"].width = 20
+    for row in ws2.iter_rows(min_row=2):
+        for c in row:
+            c.alignment = Alignment(wrap_text=True, vertical="top")
+    dv = DataValidation(type="list", allow_blank=True, formula1=(
+        '"once daily,twice daily,three times daily,four times daily,once weekly,at night,not stated"'))
+    ws2.add_data_validation(dv)
+    dv.add("D2:D%d" % (len(rows) + 1))
+    ws2.freeze_panes = "A2"
+    wb.save(path)
+    return len(rows)
+
+
 def main():
     os.makedirs(ROOT + "/sheets", exist_ok=True)
     dbfile = "/tmp/sheet_cases.db"
@@ -361,7 +432,9 @@ def main():
         "mechanism": v.mechanism, "management": v.management, "evidence": v.evidence,
         "kind": v.kind, "rule_id": v.rule_id}) for k, v in c.items()} for c in cases],
         open(ROOT + "/out/alert_cases.json", "w"), ensure_ascii=False, indent=1)
+    n3 = write_frequency_sheet_118(ROOT + "/sheets/frequency_blind_118.xlsx")
     print("alert sheet rows:", n1, "| frequency sheet rows:", n2)
+    print("frequency sheet (all 118 items) rows:", n3)
 
 
 if __name__ == "__main__":

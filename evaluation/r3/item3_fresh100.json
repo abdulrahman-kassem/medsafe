@@ -1,0 +1,1895 @@
+{
+ "counts": {
+  "outside62": 153,
+  "combination": 92,
+  "other": 20,
+  "matching_brand_missing": 2,
+  "matching_spelling": 2
+ },
+ "total_unresolved": 269,
+ "rows": [
+  {
+   "index": 5,
+   "name": "Bi-Profenid",
+   "instructions": "قرص عند اللزوم",
+   "category": "outside62",
+   "evidence": "ingredient: ketoprofen"
+  },
+  {
+   "index": 6,
+   "name": "Colospasmin",
+   "instructions": "1 شريط، قرص كل 12 ساعة قبل الأكل",
+   "category": "outside62",
+   "evidence": "ingredient: mebeverine"
+  },
+  {
+   "index": 7,
+   "name": "Scopinal",
+   "instructions": "1 شريط، قرص 3 مرات يوميا قبل الأكل",
+   "category": "outside62",
+   "evidence": "spelling variant of sominal, substance: phenobarbitone"
+  },
+  {
+   "index": 8,
+   "name": "Anazol",
+   "instructions": "1 شريط، قرص 3 مرات يوميا بعد الأكل",
+   "category": "outside62",
+   "evidence": "spelling variant of danazol, substance: danazol"
+  },
+  {
+   "index": 10,
+   "name": "Dormival",
+   "instructions": "2 كبسولة قبل النوم بساعة",
+   "category": "combination",
+   "evidence": "HUMULUS LUPULUS EXTRACT+VALERIANA EXTRACT"
+  },
+  {
+   "index": 12,
+   "name": "Betaserc",
+   "instructions": "قرص كل 12 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: betahistine"
+  },
+  {
+   "index": 13,
+   "name": "Olyview",
+   "instructions": "بخاخة للفم 3 مرات يوميا",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 15,
+   "name": "Cefzim",
+   "instructions": "2 فيال، تحل في 4 سم ثم 2 سم عضل كل 12 ساعة بعد عمل اختبار حساسية",
+   "category": "outside62",
+   "evidence": "ingredient: ceftazidime"
+  },
+  {
+   "index": 16,
+   "name": "Nanazoxide",
+   "instructions": "قرص صباحا ومساء بعد الأكل (في حالة الإسهال)",
+   "category": "outside62",
+   "evidence": "spelling variant of nanazoxid, substance: nitazoxanide"
+  },
+  {
+   "index": 17,
+   "name": "Evastine",
+   "instructions": "قرص مساء (لحساسية الحلق)",
+   "category": "outside62",
+   "evidence": "ingredient: ebastine"
+  },
+  {
+   "index": 20,
+   "name": "Novaldol",
+   "instructions": "قرص يوميا 3 مرات بعد الأكل (للحمى)",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 21,
+   "name": "Epidron",
+   "instructions": "حقن عضل عند اللزوم كل 24 ساعة (عند ضيق التنفس)",
+   "category": "outside62",
+   "evidence": "ingredient: dexamethasone sodium phosphate"
+  },
+  {
+   "index": 23,
+   "name": "Vitacid C",
+   "instructions": "حبة واحدة يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: vitamin b complex, vitamin c"
+  },
+  {
+   "index": 24,
+   "name": "Vit D3",
+   "instructions": "حبة واحدة يوميا",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 26,
+   "name": "Depovit B12",
+   "instructions": "حقنة عضل كل 3 أيام",
+   "category": "outside62",
+   "evidence": "ingredient: hydroxocobalamin"
+  },
+  {
+   "index": 27,
+   "name": "Arythrex",
+   "instructions": "قرص كل 12 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: celecoxib"
+  },
+  {
+   "index": 28,
+   "name": "Alphintern",
+   "instructions": "قرص قبل الأكل بساعة 3 مرات",
+   "category": "combination",
+   "evidence": "CHYMOTRYPSIN+TRYPSIN"
+  },
+  {
+   "index": 29,
+   "name": "Remeron",
+   "instructions": "1/2 قرص قبل النوم مساء",
+   "category": "outside62",
+   "evidence": "ingredient: mirtazapine"
+  },
+  {
+   "index": 30,
+   "name": "Haemojet",
+   "instructions": "3 أمبولات تضاف على 250 سم محلول ملح وريد ببطء كل يومين",
+   "category": "outside62",
+   "evidence": "ingredient: ferric hydroxide polymaltose, iron"
+  },
+  {
+   "index": 31,
+   "name": "Avil",
+   "instructions": "أمبول يضاف على 250 سم محلول ملح وريد ببطء",
+   "category": "outside62",
+   "evidence": "ingredient: pheniramine"
+  },
+  {
+   "index": 32,
+   "name": "B-Com",
+   "instructions": "أمبول يضاف على 250 سم محلول ملح وريد ببطء",
+   "category": "outside62",
+   "evidence": "ingredient: vitamin b complex"
+  },
+  {
+   "index": 33,
+   "name": "Medexaflam",
+   "instructions": "حقنة عضل يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: meloxicam"
+  },
+  {
+   "index": 34,
+   "name": "Dantrelax",
+   "instructions": "كبسولة مساء",
+   "category": "outside62",
+   "evidence": "ingredient: dantrolene"
+  },
+  {
+   "index": 35,
+   "name": "Recoxibright",
+   "instructions": "قرص كل 24 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: etoricoxib"
+  },
+  {
+   "index": 36,
+   "name": "Diginorm",
+   "instructions": "قرص 3 مرات يوميا وسط الأكل",
+   "category": "combination",
+   "evidence": "spelling variant of digenorm (PAPAIN+PEPSIN+SANZYME 3500)"
+  },
+  {
+   "index": 37,
+   "name": "Eucarbon",
+   "instructions": "قرص مرتين يوميا بعد الأكل",
+   "category": "combination",
+   "evidence": "CHARCOAL+FENNEL OIL+PEPPERMINT OIL+RHUBARB+SENNA+SULPHUR"
+  },
+  {
+   "index": 38,
+   "name": "Duspatalin",
+   "instructions": "كبسولة مرتين يوميا قبل الأكل",
+   "category": "outside62",
+   "evidence": "ingredient: mebeverine"
+  },
+  {
+   "index": 39,
+   "name": "Atarax",
+   "instructions": "حبة عند النوم",
+   "category": "outside62",
+   "evidence": "ingredient: hydroxyzine hydrochloride"
+  },
+  {
+   "index": 40,
+   "name": "Cetirizine",
+   "instructions": "حبة صباحا مرة يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: cetirizine"
+  },
+  {
+   "index": 41,
+   "name": "Fucicort",
+   "instructions": "مرتين يوميا",
+   "category": "combination",
+   "evidence": "BETAMETHASONE+FUCIDIC ACID"
+  },
+  {
+   "index": 43,
+   "name": "Oflam",
+   "instructions": "3 مرات يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: , diclofenac potassium"
+  },
+  {
+   "index": 45,
+   "name": "Alphintern",
+   "instructions": "قرص كل 12 ساعة يوميا",
+   "category": "combination",
+   "evidence": "CHYMOTRYPSIN+TRYPSIN"
+  },
+  {
+   "index": 46,
+   "name": "Caltonex",
+   "instructions": "قرص بعد الغداء",
+   "category": "combination",
+   "evidence": "CALCIUM+VITAMIN D3+MAGNESIUM+ZINC"
+  },
+  {
+   "index": 47,
+   "name": "Methyltechno",
+   "instructions": "لزقة على اللسان يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: methylcobalamin"
+  },
+  {
+   "index": 48,
+   "name": "Betaserc",
+   "instructions": "قرص في اليوم",
+   "category": "outside62",
+   "evidence": "ingredient: betahistine"
+  },
+  {
+   "index": 49,
+   "name": "Levohistam",
+   "instructions": "قرص ليلا",
+   "category": "outside62",
+   "evidence": "ingredient: levocetirizine"
+  },
+  {
+   "index": 51,
+   "name": "Nexium",
+   "instructions": "قرص قبل الفطار بساعتين",
+   "category": "outside62",
+   "evidence": "ingredient: esomeprazole"
+  },
+  {
+   "index": 52,
+   "name": "Navidoxine",
+   "instructions": "قرص صباحا وقرص مساء",
+   "category": "combination",
+   "evidence": "MECLIZINE+VITAMIN B6"
+  },
+  {
+   "index": 53,
+   "name": "Granitryl",
+   "instructions": "قرص قبل الغداء",
+   "category": "outside62",
+   "evidence": "ingredient: granisetron"
+  },
+  {
+   "index": 54,
+   "name": "Allzyme",
+   "instructions": "قرص قبل الغداء وقرصين قبل العشاء",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 56,
+   "name": "Anti-Cox II",
+   "instructions": "قرص بعد العشاء",
+   "category": "outside62",
+   "evidence": "ingredient: meloxicam"
+  },
+  {
+   "index": 57,
+   "name": "Dulvin",
+   "instructions": "قرص بعد الفطار",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 58,
+   "name": "Conventin",
+   "instructions": "كبسولة مساء",
+   "category": "outside62",
+   "evidence": "ingredient: gabapentin"
+  },
+  {
+   "index": 59,
+   "name": "Diclopro",
+   "instructions": "قرص بعد الغداء",
+   "category": "outside62",
+   "evidence": "ingredient: diclofenac diethylamine, diclofenac potassium, diclofenac potassium 50 mg"
+  },
+  {
+   "index": 60,
+   "name": "D-Dep",
+   "instructions": "قرص بعد الإفطار",
+   "category": "combination",
+   "evidence": "CHOLECALCIFEROL(VITAMIN D3)+VITAMIN K2 | VITAMIN D3+VITAMIN K2 | VITAMIN D3+VITAMIN K2+DHA"
+  },
+  {
+   "index": 61,
+   "name": "Moventor",
+   "instructions": "قرص بعد الإفطار",
+   "category": "outside62",
+   "evidence": "ingredient: undenatured collagen type ii-hyaluronic acid -boron"
+  },
+  {
+   "index": 62,
+   "name": "Axomyelin",
+   "instructions": "قرص بعد العشاء",
+   "category": "combination",
+   "evidence": "spelling variant of axomyellin (ALPHA LIPOIC ACID+BENFOTIAMINE+PYRIDOXIN)"
+  },
+  {
+   "index": 63,
+   "name": "Karbalta",
+   "instructions": "كبسولة بعد العشاء",
+   "category": "outside62",
+   "evidence": "ingredient: duloxetine"
+  },
+  {
+   "index": 64,
+   "name": "Thumb wrist brace",
+   "instructions": "",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 65,
+   "name": "Allzyme",
+   "instructions": "قرص مرتين يوميا",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 66,
+   "name": "Etoricoxib",
+   "instructions": "قرص مرة يوميا",
+   "category": "outside62",
+   "evidence": "spelling variant of etoricox, substance: etoricoxib"
+  },
+  {
+   "index": 67,
+   "name": "Frost",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "CHONDROITIN+GLUCOSAMINE+METHYL SULPHONYL METHANE | MENTHOL+CHAMOMILE+LAVENDER+PROPYLENE GLYCOL+GLYCERIN | RACEMIC MENTOLIS+CHAMOMILE EXTRACT+PROPYLENE GLYCOL+GLYCERIN"
+  },
+  {
+   "index": 68,
+   "name": "Stugeron",
+   "instructions": "قرص 3 مرات يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: cinnarizine"
+  },
+  {
+   "index": 69,
+   "name": "Cervitam",
+   "instructions": "كبسولة كل 12 ساعة",
+   "category": "combination",
+   "evidence": "PIRACETAM+VINCAMINE"
+  },
+  {
+   "index": 70,
+   "name": "Depovit B12",
+   "instructions": "حقن عضل كل 3 أيام",
+   "category": "outside62",
+   "evidence": "ingredient: hydroxocobalamin"
+  },
+  {
+   "index": 71,
+   "name": "Texacort",
+   "instructions": "دهان 3 مرات يوميا لمدة 5 أيام",
+   "category": "outside62",
+   "evidence": "ingredient: hydrocortisone butyrate"
+  },
+  {
+   "index": 72,
+   "name": "Cal-Mag",
+   "instructions": "قرص بعد الإفطار",
+   "category": "combination",
+   "evidence": "CALCIUM CARBONATE+VITAMIN D3+MAGNESIUM | CALCIUM CITRATE+MAGNESIUM CITRATE+VIT. D3  1000 IU+VIT. K2 - MK7  25 MCG | CALCIUM+MAGNESIUM"
+  },
+  {
+   "index": 73,
+   "name": "Irovast",
+   "instructions": "قرص بعد الغداء",
+   "category": "combination",
+   "evidence": "FERROUS BISGLYICINATE+VITAMIN C"
+  },
+  {
+   "index": 74,
+   "name": "Biovit B12",
+   "instructions": "كل أسبوع",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 75,
+   "name": "Topigent",
+   "instructions": "غسول مرة يوميا",
+   "category": "outside62",
+   "evidence": "spelling variant of optigent, substance: gentamicin"
+  },
+  {
+   "index": 76,
+   "name": "Soft Line",
+   "instructions": "مرطب مرتين يوميا",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 77,
+   "name": "Isoromyderm",
+   "instructions": "مساءً دهان على الحبوب لمدة ساعة",
+   "category": "combination",
+   "evidence": "ERYTHROMYCIN+ISOTRETINOIN"
+  },
+  {
+   "index": 78,
+   "name": "Anistrey",
+   "instructions": "7.5 (1x1)، 6 (1x1)، 5 (1x1)",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 79,
+   "name": "Nanazoxid",
+   "instructions": "10 (1x2)، 7.5 (1x2)، 6 (1x1)",
+   "category": "outside62",
+   "evidence": "ingredient: nitazoxanide"
+  },
+  {
+   "index": 81,
+   "name": "Wetdon",
+   "instructions": "كل 8 ساعات",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 83,
+   "name": "Mucosol Pediatric",
+   "instructions": "4 سم 3 مرات يوميا لمدة 5 أيام",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 84,
+   "name": "Thiotacid Compound",
+   "instructions": "قرص قبل الفطار والعشاء بنصف ساعة",
+   "category": "combination",
+   "evidence": "THIOCTIC ACID(ALPHA LIPOIC ACID)+VITAMIN B1+VITAMIN B12"
+  },
+  {
+   "index": 85,
+   "name": "Praxilene SR",
+   "instructions": "قرص الفطار والعشاء",
+   "category": "outside62",
+   "evidence": "spelling variant of praxilene, substance: naftidrofuryl"
+  },
+  {
+   "index": 86,
+   "name": "Milga Max",
+   "instructions": "قرص بعد الغداء",
+   "category": "combination",
+   "evidence": "VITAMIN B6+VITAMIN B12+BENFOTIAMINE+MAGNESIUM+CO-ENZYME Q10"
+  },
+  {
+   "index": 87,
+   "name": "Dapaplex",
+   "instructions": "قرص بعد الغداء",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 88,
+   "name": "Glaptivia Plus",
+   "instructions": "قرص الفطار والعشاء",
+   "category": "combination",
+   "evidence": "METFORMIN+SITAGLIPTIN"
+  },
+  {
+   "index": 91,
+   "name": "Dispercam",
+   "instructions": "قرص بعد الفطار يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: piroxicam"
+  },
+  {
+   "index": 92,
+   "name": "Mucotec",
+   "instructions": "كبسولة كل 8 ساعات",
+   "category": "outside62",
+   "evidence": "ingredient: erdosteine"
+  },
+  {
+   "index": 93,
+   "name": "Downoprazol",
+   "instructions": "كبسولة على الريق صباحا",
+   "category": "combination",
+   "evidence": "OMEPRAZOLE+SODIUM BICARBONATE"
+  },
+  {
+   "index": 94,
+   "name": "Netlook",
+   "instructions": "كبسولة بعد الغداء",
+   "category": "outside62",
+   "evidence": "ingredient: isotretinoin"
+  },
+  {
+   "index": 95,
+   "name": "Cikatro",
+   "instructions": "دهان مساء",
+   "category": "outside62",
+   "evidence": "spelling variant of katro, substance: "
+  },
+  {
+   "index": 96,
+   "name": "Ebamoist",
+   "instructions": "دهان مرطب للجلد",
+   "category": "combination",
+   "evidence": "DIMETHICONE+PANTHENOL+ZINC OXIDE+GLYCERIN+ALOE VERA+PAPAYA+HONEY+ALLANTOIN+VITAMIN E"
+  },
+  {
+   "index": 98,
+   "name": "Ambezim",
+   "instructions": "قرص 3 مرات",
+   "category": "combination",
+   "evidence": "CHYMOTRYPSIN+TRYPSIN"
+  },
+  {
+   "index": 99,
+   "name": "Neuroton",
+   "instructions": "قرص كل 12 ساعة",
+   "category": "combination",
+   "evidence": "FOLIC ACID+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12 | VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12"
+  },
+  {
+   "index": 100,
+   "name": "Foradil",
+   "instructions": "كبسولة للشفط 3 مرات",
+   "category": "outside62",
+   "evidence": "ingredient: formoterol fumarate"
+  },
+  {
+   "index": 101,
+   "name": "Spiriva",
+   "instructions": "كبسولة للشفط كل 24 ساعة (شريط واحد)",
+   "category": "outside62",
+   "evidence": "ingredient: , tiotropium bromide"
+  },
+  {
+   "index": 102,
+   "name": "Miflonide",
+   "instructions": "2 كبسولة للشفط صباحا و 2 كبسولة للشفط مساء، الغرغرة بالماء بعد الاستعمال",
+   "category": "outside62",
+   "evidence": "ingredient: budesonide"
+  },
+  {
+   "index": 104,
+   "name": "Lasilactone",
+   "instructions": "نصف قرص على الريق يوميا",
+   "category": "combination",
+   "evidence": "FUROSEMIDE+SPIRONOLACTONE"
+  },
+  {
+   "index": 105,
+   "name": "Methabiogen",
+   "instructions": "قرص كل 24 ساعة صباحا",
+   "category": "outside62",
+   "evidence": "ingredient: dexamethasone"
+  },
+  {
+   "index": 106,
+   "name": "Trimed Flu",
+   "instructions": "قرص مرتين يوميا",
+   "category": "combination",
+   "evidence": "LORATADINE+PARACETAMOL(ACETAMINOPHEN)+PSEUDOEPHEDRINE"
+  },
+  {
+   "index": 107,
+   "name": "Meramerix",
+   "instructions": "قرص كل 24 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: moxifloxacin"
+  },
+  {
+   "index": 108,
+   "name": "Orchinohist",
+   "instructions": "قطرة بالعين مرة يوميا لمدة أسبوع",
+   "category": "outside62",
+   "evidence": "ingredient: alcaftadine"
+  },
+  {
+   "index": 109,
+   "name": "Co-Avazir",
+   "instructions": "قطرة بالعين مرتين يوميا لمدة أسبوعين",
+   "category": "combination",
+   "evidence": "DEXAMETHASONE+TOBRAMYCIN"
+  },
+  {
+   "index": 110,
+   "name": "Pabal",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: carbetocin"
+  },
+  {
+   "index": 111,
+   "name": "Cytotec",
+   "instructions": "4 أقراص",
+   "category": "outside62",
+   "evidence": "ingredient: misoprostol"
+  },
+  {
+   "index": 112,
+   "name": "Inderal",
+   "instructions": "قرص 3 مرات بعد الأكل",
+   "category": "outside62",
+   "evidence": "ingredient: propranolol"
+  },
+  {
+   "index": 113,
+   "name": "Primrose Plus",
+   "instructions": "كبسولة بعد العشاء",
+   "category": "combination",
+   "evidence": "EVENING PRIMROSE OIL+VITAMIN E"
+  },
+  {
+   "index": 115,
+   "name": "Bronchicum",
+   "instructions": "ملعقتين كبار كل 8 ساعات",
+   "category": "outside62",
+   "evidence": "ingredient: ivy leaf extract, thyme fluid extract"
+  },
+  {
+   "index": 117,
+   "name": "Powercaps",
+   "instructions": "كبسولة 3 مرات يوميا",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 118,
+   "name": "Liver Albumin Plus",
+   "instructions": "كبسولة بعد الفطار والعشاء",
+   "category": "outside62",
+   "evidence": "ingredient: liver support formula"
+  },
+  {
+   "index": 119,
+   "name": "Arcalion",
+   "instructions": "2 قرص بعد الغداء يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: sulbutiamine"
+  },
+  {
+   "index": 121,
+   "name": "Depovit B12",
+   "instructions": "عضل يوم بعد يوم",
+   "category": "outside62",
+   "evidence": "ingredient: hydroxocobalamin"
+  },
+  {
+   "index": 122,
+   "name": "Isopto Maxitrol",
+   "instructions": "نقطة للعين مرتين يوميا لمدة 5 أيام",
+   "category": "combination",
+   "evidence": "DEXAMETHASONE+NEOMYCIN SULPHATE+POLYMYXIN B SULPHATE"
+  },
+  {
+   "index": 123,
+   "name": "Reniclair",
+   "instructions": "بخاخة للأنف مرتين يوميا",
+   "category": "combination",
+   "evidence": "GLYCEROL+HPMC+EUCALYPTUS OIL+ROSEMARY+THYME+MENTHOL"
+  },
+  {
+   "index": 124,
+   "name": "Ferrotonic",
+   "instructions": "قرص كل 12 ساعة",
+   "category": "combination",
+   "evidence": "spelling variant of ferrotron (IRON+ZINC+COPPER+MOLYBDENUM+VITAMIN B1+V)"
+  },
+  {
+   "index": 125,
+   "name": "Pronto",
+   "instructions": "كيس على كوب ماء مرة واحدة بالنهار",
+   "category": "combination",
+   "evidence": "CAFFEINE+PARACETAMOL(ACETAMINOPHEN) | PROTEIN+CALCIUM+IRON+VITAMIN C+VITAMIN D3"
+  },
+  {
+   "index": 128,
+   "name": "Ranitak",
+   "instructions": "قرص بعد العشاء يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: ranitidine"
+  },
+  {
+   "index": 130,
+   "name": "Ambezim",
+   "instructions": "قرص قبل الأكل",
+   "category": "combination",
+   "evidence": "CHYMOTRYPSIN+TRYPSIN"
+  },
+  {
+   "index": 131,
+   "name": "Velosef",
+   "instructions": "حبة كل 12 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: cephradine"
+  },
+  {
+   "index": 132,
+   "name": "Dexpanthenol",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: dexapanthenol"
+  },
+  {
+   "index": 134,
+   "name": "Cutivate",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: fluticasone propionate"
+  },
+  {
+   "index": 135,
+   "name": "Tavegyl",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: clemastine"
+  },
+  {
+   "index": 136,
+   "name": "Remowax",
+   "instructions": "1 × 7",
+   "category": "outside62",
+   "evidence": "ingredient: carbamide peroxide"
+  },
+  {
+   "index": 137,
+   "name": "Vascular",
+   "instructions": "قرص 1 × 2",
+   "category": "outside62",
+   "evidence": "ingredient: isoxsuprine"
+  },
+  {
+   "index": 138,
+   "name": "Bi Profenid",
+   "instructions": "لبوس عند اللزوم",
+   "category": "outside62",
+   "evidence": "ingredient: ketoprofen"
+  },
+  {
+   "index": 139,
+   "name": "Ultra Calce",
+   "instructions": "قرص يوميا",
+   "category": "combination",
+   "evidence": "ASCORBIC ACID+BORON AAC+CALCIUM CARBONATE+CHOLECALCIFEROL+HORSETAIL EXTAX+IPRIFLAVONE+LYSINE+MAGNESI"
+  },
+  {
+   "index": 140,
+   "name": "Vitaferrol",
+   "instructions": "1 × 2",
+   "category": "combination",
+   "evidence": "FOLIC ACID+IRON+MANGANESE+VITAMIN B12+VITAMIN C+ZINC | IRON+NICOTINAMIDE+PANTHENOL+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12"
+  },
+  {
+   "index": 141,
+   "name": "Neurobion",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "VITAMIN B1+VITAMIN B6+VITAMIN B12"
+  },
+  {
+   "index": 143,
+   "name": "Livial",
+   "instructions": "قرص يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: tibolone"
+  },
+  {
+   "index": 144,
+   "name": "Anti-Cox II",
+   "instructions": "مرة مساء",
+   "category": "outside62",
+   "evidence": "ingredient: meloxicam"
+  },
+  {
+   "index": 145,
+   "name": "Escita",
+   "instructions": "مرة مساء",
+   "category": "outside62",
+   "evidence": "ingredient: escitalopram"
+  },
+  {
+   "index": 146,
+   "name": "Amipride",
+   "instructions": "مرة مساء",
+   "category": "outside62",
+   "evidence": "ingredient: amisulpride"
+  },
+  {
+   "index": 147,
+   "name": "Zolam",
+   "instructions": "مرة مساء",
+   "category": "outside62",
+   "evidence": "ingredient: alprazolam"
+  },
+  {
+   "index": 148,
+   "name": "Selenium ACE",
+   "instructions": "قرص بعد الغداء",
+   "category": "combination",
+   "evidence": "SELENIUM+VITAMINS (A-C-E) | VITAMIN A+VITAMIN E+VITAMIN C+SELENIUM"
+  },
+  {
+   "index": 149,
+   "name": "Haemoton",
+   "instructions": "كبسولة بعد العشاء",
+   "category": "combination",
+   "evidence": "COPPER+FERROUS FUMARATE+FOLIC ACID+MANGANESE+VITAMIN B12+VITAMIN C"
+  },
+  {
+   "index": 150,
+   "name": "Tebonina Forte",
+   "instructions": "قرص بعد الفطار",
+   "category": "outside62",
+   "evidence": "ingredient: ginkgo biloba"
+  },
+  {
+   "index": 151,
+   "name": "Ospamox",
+   "instructions": "قرص بعد الفطار وبعد العشاء",
+   "category": "matching_brand_missing",
+   "evidence": "substance covered but this brand is not in the layer: amoxicillin"
+  },
+  {
+   "index": 153,
+   "name": "Elonda",
+   "instructions": "نصف قرص كل 12 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: cabergoline"
+  },
+  {
+   "index": 155,
+   "name": "Klenva",
+   "instructions": "تشطيف مهبلي",
+   "category": "combination",
+   "evidence": "ALUM+CHAMOMILE EXTRACT+THYMOL+MENTHOL+METHYL PARABEN+CITRIC ACID"
+  },
+  {
+   "index": 156,
+   "name": "Tabunex",
+   "instructions": "بخة مرة كل 12 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: mometasone furoate"
+  },
+  {
+   "index": 157,
+   "name": "Evastine",
+   "instructions": "حباية بعد العشاء",
+   "category": "outside62",
+   "evidence": "ingredient: ebastine"
+  },
+  {
+   "index": 158,
+   "name": "Dolabactin",
+   "instructions": "حباية بعد الغداء",
+   "category": "outside62",
+   "evidence": "ingredient: moxifloxacin"
+  },
+  {
+   "index": 159,
+   "name": "Ferrotron",
+   "instructions": "كبسولة بعد الغداء",
+   "category": "combination",
+   "evidence": "IRON+ZINC+COPPER+MOLYBDENUM+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12+FOLIC ACID+BIOTIN+VITAMIN C"
+  },
+  {
+   "index": 160,
+   "name": "Dexamethasone",
+   "instructions": "حقنة عضل كل 12 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: dexamethasone, dexamethasone sodium phosphate"
+  },
+  {
+   "index": 161,
+   "name": "Dalacin",
+   "instructions": "دهان مرة يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: clindamycin"
+  },
+  {
+   "index": 163,
+   "name": "Zithrocin",
+   "instructions": "قرص كل يوم",
+   "category": "matching_spelling",
+   "evidence": "spelling variant of azithromycin, substance covered: azithromycin"
+  },
+  {
+   "index": 164,
+   "name": "All-Vent",
+   "instructions": "ملعقة 3 مرات يوميا",
+   "category": "combination",
+   "evidence": "BROMHEXINE+GUAIFENESIN+MENTHOL+TERBUTALINE"
+  },
+  {
+   "index": 165,
+   "name": "Apidone",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "CHLORPHENIRAMINE+DEXAMETHASONE"
+  },
+  {
+   "index": 166,
+   "name": "Etaphylline Adult",
+   "instructions": "لبوسة عند اللزوم",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 167,
+   "name": "Cosamine",
+   "instructions": "دهان مرتين يوميا",
+   "category": "combination",
+   "evidence": "GLUCOSAMINE SULFATE+CHONDROITIN SULFATE+MSM+MENTHOL+CLOVE OIL+CAMPHOR+GINGER+GINKO BILOBA+WILLOW BAR"
+  },
+  {
+   "index": 168,
+   "name": "Diacerein",
+   "instructions": "كبسولة مرتين يوميا (30 كبسولة)",
+   "category": "outside62",
+   "evidence": "ingredient: diacerein"
+  },
+  {
+   "index": 169,
+   "name": "Flector",
+   "instructions": "كبسولة مرتين يوميا (20 كبسولة)",
+   "category": "outside62",
+   "evidence": "ingredient: diclofenac epolamine, diclofenac sodium"
+  },
+  {
+   "index": 170,
+   "name": "Anti-Cox II",
+   "instructions": "قرص يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: meloxicam"
+  },
+  {
+   "index": 171,
+   "name": "PK-Merz",
+   "instructions": "قرص مرتين يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: amantadine"
+  },
+  {
+   "index": 173,
+   "name": "Kellagon",
+   "instructions": "كبسولة مرتين يوميا",
+   "category": "combination",
+   "evidence": "CYMBOPOGON PROXIMUS+KHELLIN | HALFA BAR EXTRACT+KHELLIN"
+  },
+  {
+   "index": 174,
+   "name": "Cardura",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: doxazosin"
+  },
+  {
+   "index": 175,
+   "name": "Cefotax",
+   "instructions": "حقنة عضل كل 24 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: cefotaxime"
+  },
+  {
+   "index": 177,
+   "name": "Conjyclear Forte",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: olopatadine"
+  },
+  {
+   "index": 178,
+   "name": "Artelac",
+   "instructions": "قطرة للعين",
+   "category": "outside62",
+   "evidence": "ingredient: hydroxypropyl methylcellulose"
+  },
+  {
+   "index": 179,
+   "name": "Biodroxil",
+   "instructions": "كبسولة كل 12 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: cefadroxil"
+  },
+  {
+   "index": 180,
+   "name": "Mucogel",
+   "instructions": "ملعقة كبيرة 3 مرات يوميا",
+   "category": "combination",
+   "evidence": "ALUMINIUM HYDROXIDE+MAGNESIUM HYDROXIDE+OXETHAZINE"
+  },
+  {
+   "index": 181,
+   "name": "Petro",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "CAFFEINE+DROTAVERINE+PARACETAMOL(ACETAMINOPHEN)"
+  },
+  {
+   "index": 182,
+   "name": "Flumox",
+   "instructions": "عضل يوميا",
+   "category": "combination",
+   "evidence": "AMOXICILLIN+FLUCLOXACILLIN"
+  },
+  {
+   "index": 184,
+   "name": "Arcalion Forte",
+   "instructions": "قرص صباحا",
+   "category": "outside62",
+   "evidence": "ingredient: sulbutiamine"
+  },
+  {
+   "index": 186,
+   "name": "Arcalion",
+   "instructions": "قرص مرتين في اليوم",
+   "category": "outside62",
+   "evidence": "ingredient: sulbutiamine"
+  },
+  {
+   "index": 188,
+   "name": "Flopadex",
+   "instructions": "كبسولة يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: silodosin"
+  },
+  {
+   "index": 189,
+   "name": "Vesicare",
+   "instructions": "قرص يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: solifenacin succinate"
+  },
+  {
+   "index": 190,
+   "name": "Quinabiotic",
+   "instructions": "قرص يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: gemifloxacin"
+  },
+  {
+   "index": 191,
+   "name": "Duricef",
+   "instructions": "كبسولة كل 12 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: cefadroxil, cefadroxil monohydrate"
+  },
+  {
+   "index": 192,
+   "name": "Oflam",
+   "instructions": "قرص 3 مرات بعد الأكل",
+   "category": "outside62",
+   "evidence": "ingredient: , diclofenac potassium"
+  },
+  {
+   "index": 196,
+   "name": "Sulbin",
+   "instructions": "4 فيال، حقنة بالعضل كل 12 ساعة",
+   "category": "combination",
+   "evidence": "AMPICILLIN+SULBACTAM"
+  },
+  {
+   "index": 197,
+   "name": "Primperan",
+   "instructions": "1 سم عضل عند اللزوم",
+   "category": "outside62",
+   "evidence": "ingredient: metoclopramide"
+  },
+  {
+   "index": 198,
+   "name": "Dextrose in Saline",
+   "instructions": "400 سم بالوريد بالتنقيط الآن",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 199,
+   "name": "Folicap",
+   "instructions": "مساء",
+   "category": "outside62",
+   "evidence": "ingredient: folic acid"
+  },
+  {
+   "index": 200,
+   "name": "Utrocare",
+   "instructions": "كبسولة صباحا ومساء",
+   "category": "outside62",
+   "evidence": "ingredient: progesterone"
+  },
+  {
+   "index": 201,
+   "name": "Buscopan",
+   "instructions": "عند اللزوم",
+   "category": "combination",
+   "evidence": "DIPYRONE(METAMIZOLE)+HYOSCINE | HYOSCINE+PARACETAMOL(ACETAMINOPHEN)"
+  },
+  {
+   "index": 202,
+   "name": "Galvus Met",
+   "instructions": "قرص قبل الأكل",
+   "category": "combination",
+   "evidence": "METFORMIN HYDROCHLORIDE+VILDAGLIPTIN"
+  },
+  {
+   "index": 205,
+   "name": "Sparcin",
+   "instructions": "2 قرص أول يوم ثم قرص كل 24 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: sparfloxacin"
+  },
+  {
+   "index": 206,
+   "name": "Urivin",
+   "instructions": "فوار على نصف كوب ماء قبل الأكل",
+   "category": "combination",
+   "evidence": "ATROPINE SULPHATE+COLCHICINE+KHELLIN+PIPERAZINE | COLCHICINE+KHELLIN+PIPERAZINE"
+  },
+  {
+   "index": 207,
+   "name": "Tavegyl",
+   "instructions": "ملعقة صغيرة مرتين",
+   "category": "outside62",
+   "evidence": "ingredient: clemastine"
+  },
+  {
+   "index": 208,
+   "name": "Ceclor",
+   "instructions": "5 سم مرتين",
+   "category": "outside62",
+   "evidence": "ingredient: cefaclor"
+  },
+  {
+   "index": 209,
+   "name": "Ultragriseofulvin",
+   "instructions": "نصف قرص بعد الأكل مرتين",
+   "category": "outside62",
+   "evidence": "ingredient: griseofulvin"
+  },
+  {
+   "index": 210,
+   "name": "Cutistad",
+   "instructions": "رش موضعي مرتين",
+   "category": "outside62",
+   "evidence": "ingredient: clotrimazole"
+  },
+  {
+   "index": 211,
+   "name": "Quadriderm",
+   "instructions": "دهان مساء",
+   "category": "combination",
+   "evidence": "BETAMETHASONE+CLIOQUINOL+GENTAMICIN+TOLNAFTATE"
+  },
+  {
+   "index": 212,
+   "name": "Uricol Plus",
+   "instructions": "كيس 3 مرات",
+   "category": "combination",
+   "evidence": "COLCHICINE+KHELLIN+PIPERAZINE CITRATE"
+  },
+  {
+   "index": 213,
+   "name": "Ciprodiazole",
+   "instructions": "قرص مرتين",
+   "category": "combination",
+   "evidence": "CIPROFLOXACIN+METRONIDAZOLE"
+  },
+  {
+   "index": 214,
+   "name": "Spasmo-Amrase",
+   "instructions": "قرص 3 مرات",
+   "category": "combination",
+   "evidence": "PANCREATIN+PAPAIN+OX-BILE EXTRACT+DIMETHICONE+MEBEVERINE"
+  },
+  {
+   "index": 215,
+   "name": "Visceralgine",
+   "instructions": "لبوسة عند اللزوم",
+   "category": "outside62",
+   "evidence": "ingredient: tiemonium methylsulphate"
+  },
+  {
+   "index": 216,
+   "name": "Cymbalta",
+   "instructions": "كبسولة صباحا وظهرا",
+   "category": "outside62",
+   "evidence": "ingredient: duloxetine"
+  },
+  {
+   "index": 217,
+   "name": "Centalify",
+   "instructions": "قرص ليلا",
+   "category": "outside62",
+   "evidence": "ingredient: aripiprazole"
+  },
+  {
+   "index": 218,
+   "name": "Achtenon",
+   "instructions": "قرص ليلا",
+   "category": "outside62",
+   "evidence": "ingredient: biperidene"
+  },
+  {
+   "index": 219,
+   "name": "Aironyl",
+   "instructions": "5 سم 3 مرات",
+   "category": "outside62",
+   "evidence": "ingredient: terbutaline"
+  },
+  {
+   "index": 221,
+   "name": "Cefaxon",
+   "instructions": "5 سم حقنة عضل كل 24 ساعة",
+   "category": "outside62",
+   "evidence": "spelling variant of cefaxone, substance: ceftriaxone"
+  },
+  {
+   "index": 222,
+   "name": "Tamsulin",
+   "instructions": "1 شريط، كبسولة كل مساء",
+   "category": "combination",
+   "evidence": "SOLIFENACIN+TAMSULOSIN"
+  },
+  {
+   "index": 224,
+   "name": "Rowatinex",
+   "instructions": "كبسولة كل 8 ساعات",
+   "category": "combination",
+   "evidence": "ANETHOL+BORNEOL+CAMPHENE+CINEOLE+ETHAVERINE+FENCHONE+PINENE"
+  },
+  {
+   "index": 225,
+   "name": "Proximol",
+   "instructions": "فوار كل 12 ساعة",
+   "category": "combination",
+   "evidence": "HEXAMINE+PIPERAZINE+PROXIMADIOL"
+  },
+  {
+   "index": 226,
+   "name": "Kellagon",
+   "instructions": "كبسولة كل 8 ساعات",
+   "category": "combination",
+   "evidence": "CYMBOPOGON PROXIMUS+KHELLIN | HALFA BAR EXTRACT+KHELLIN"
+  },
+  {
+   "index": 227,
+   "name": "Becozyme",
+   "instructions": "حقنة عضل كل 3 أيام",
+   "category": "combination",
+   "evidence": "VITAMIN B1+VITAMIN B2+VITAMIN B3+VITAMIN B5+VITAMIN B6"
+  },
+  {
+   "index": 228,
+   "name": "Ferrotron",
+   "instructions": "كبسولة يوميا",
+   "category": "combination",
+   "evidence": "IRON+ZINC+COPPER+MOLYBDENUM+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12+FOLIC ACID+BIOTIN+VITAMIN C"
+  },
+  {
+   "index": 229,
+   "name": "Avil",
+   "instructions": "حقنة عند اللزوم",
+   "category": "outside62",
+   "evidence": "ingredient: pheniramine"
+  },
+  {
+   "index": 230,
+   "name": "Norditropin",
+   "instructions": "2 وحدة تحت الجلد",
+   "category": "outside62",
+   "evidence": "ingredient: somatropin"
+  },
+  {
+   "index": 232,
+   "name": "Seroxat CR",
+   "instructions": "قرص مساء",
+   "category": "outside62",
+   "evidence": "ingredient: paroxetine"
+  },
+  {
+   "index": 233,
+   "name": "Zurcal",
+   "instructions": "قرص قبل الفطار (شهر) ثم 20 مجم قرص قبل الفطار (مستمر)",
+   "category": "matching_brand_missing",
+   "evidence": "substance covered but this brand is not in the layer: pantoprazole"
+  },
+  {
+   "index": 234,
+   "name": "Vibramycin",
+   "instructions": "كبسولة مرتين",
+   "category": "outside62",
+   "evidence": "ingredient: doxycycline"
+  },
+  {
+   "index": 235,
+   "name": "Desa",
+   "instructions": "قرص مساء",
+   "category": "outside62",
+   "evidence": "ingredient: desloratadine"
+  },
+  {
+   "index": 236,
+   "name": "Oflam",
+   "instructions": "قرص بعد الأكل",
+   "category": "outside62",
+   "evidence": "ingredient: , diclofenac potassium"
+  },
+  {
+   "index": 237,
+   "name": "Urosolvin",
+   "instructions": "كيس على نصف كوب ماء",
+   "category": "combination",
+   "evidence": "spelling variant of urosolvine (ATROPINE SULPHATE+COLCHICINE+PIPERAZINE)"
+  },
+  {
+   "index": 239,
+   "name": "Mentholax",
+   "instructions": "قرص مرتين",
+   "category": "combination",
+   "evidence": "PEPPERMINT+SENNA"
+  },
+  {
+   "index": 240,
+   "name": "Spasmo-Amrase",
+   "instructions": "قرص 3 مرات",
+   "category": "combination",
+   "evidence": "PANCREATIN+PAPAIN+OX-BILE EXTRACT+DIMETHICONE+MEBEVERINE"
+  },
+  {
+   "index": 241,
+   "name": "Vitamax Plus",
+   "instructions": "كبسولة بعد الغداء",
+   "category": "combination",
+   "evidence": "MINERALS+VITAMINS"
+  },
+  {
+   "index": 243,
+   "name": "Midodrine",
+   "instructions": "قرص 3 مرات",
+   "category": "outside62",
+   "evidence": "ingredient: midodrine"
+  },
+  {
+   "index": 244,
+   "name": "Feldene",
+   "instructions": "6 أمبول، 2 أمبول في سرنجة واحدة حقن يوميا لمدة 3 أيام",
+   "category": "outside62",
+   "evidence": "ingredient: piroxicam"
+  },
+  {
+   "index": 246,
+   "name": "Eucal",
+   "instructions": "دهان 3 مرات يوميا",
+   "category": "combination",
+   "evidence": "EUCALYPTUS GLOBULUS+GAULTHERIA PROCUMBENS+SALVIA OFFICINALIS+CASSIA ANGUSTIFOLIA+COLCHICUM+CENTAUREU | EUCALYPTUS OIL+PEPPERMINT OIL+CAMPHOR OIL+COMMON JUNIPER+ARNICA EXTRACT+THYME OIL+CLOVE OIL+CARROT O"
+  },
+  {
+   "index": 247,
+   "name": "Urosolvin",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "spelling variant of urosolvine (ATROPINE SULPHATE+COLCHICINE+PIPERAZINE)"
+  },
+  {
+   "index": 248,
+   "name": "Diprofos",
+   "instructions": "حقنة عضل",
+   "category": "combination",
+   "evidence": "BETAMETHASONE DIPROPIONATE+BETAMETHASONE SODIUM PHOSPHATE"
+  },
+  {
+   "index": 251,
+   "name": "Soral",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: tenoxicam"
+  },
+  {
+   "index": 252,
+   "name": "Genurin",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: flavoxate hydrochloride"
+  },
+  {
+   "index": 253,
+   "name": "Rapiflam",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: diclofenac potassium"
+  },
+  {
+   "index": 254,
+   "name": "Cerebrolysin",
+   "instructions": "أمبول عضل يوم بعد يوم",
+   "category": "outside62",
+   "evidence": "ingredient: cerebrolysin"
+  },
+  {
+   "index": 256,
+   "name": "Flamifast",
+   "instructions": "كيس كل 12 ساعة بعد الأكل",
+   "category": "outside62",
+   "evidence": "ingredient: diclofenac potassium"
+  },
+  {
+   "index": 258,
+   "name": "Genurin",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: flavoxate hydrochloride"
+  },
+  {
+   "index": 259,
+   "name": "Epimag",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: magnesium citrate"
+  },
+  {
+   "index": 260,
+   "name": "Urinex",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "ALPHA PINENE+ANETHOL+BETA PINENE+BORNEOL+CAMPHENE+CINEOL+FENCHONEL"
+  },
+  {
+   "index": 261,
+   "name": "Unictam",
+   "instructions": "حقنة عضل كل 12 ساعة",
+   "category": "combination",
+   "evidence": "AMPICILLIN+SULBACTAM"
+  },
+  {
+   "index": 263,
+   "name": "Sine Up",
+   "instructions": "4 سم كل 8 ساعات",
+   "category": "combination",
+   "evidence": "CHLORPHENIRAMINE+PARACETAMOL(ACETAMINOPHEN)+PHENYLEPHRINE | CHLORPHENIRAMINE+PHENYLEPHRINE"
+  },
+  {
+   "index": 264,
+   "name": "Sinecod",
+   "instructions": "زجاجة، ملعقة كبيرة عند اللزوم",
+   "category": "outside62",
+   "evidence": "ingredient: butamirate citrate"
+  },
+  {
+   "index": 265,
+   "name": "Delarex",
+   "instructions": "شريط، قرص واحد مساء",
+   "category": "outside62",
+   "evidence": "ingredient: desloratadine"
+  },
+  {
+   "index": 266,
+   "name": "Unasyn",
+   "instructions": "علبة، قرص بعد الأكل كل 12 ساعة",
+   "category": "combination",
+   "evidence": "AMPICILLIN+SULBACTAM"
+  },
+  {
+   "index": 267,
+   "name": "Examide",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: torsemide"
+  },
+  {
+   "index": 268,
+   "name": "G-Sac",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "MILK THISTLE+SELENIUM+VITAMIN E+VITAMIN C+VITAMIN A+GLUTATIONE"
+  },
+  {
+   "index": 269,
+   "name": "Shark Liver Oil",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: shark liver oil"
+  },
+  {
+   "index": 270,
+   "name": "Gaptin",
+   "instructions": "كبسولة مرتين يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: gabapentin"
+  },
+  {
+   "index": 271,
+   "name": "Neuropatex",
+   "instructions": "كبسولة مساء قبل الأكل",
+   "category": "outside62",
+   "evidence": "ingredient: thioctic acid"
+  },
+  {
+   "index": 272,
+   "name": "Medexoflam",
+   "instructions": "شريط، حبة مساء",
+   "category": "outside62",
+   "evidence": "spelling variant of medexaflam, substance: meloxicam"
+  },
+  {
+   "index": 273,
+   "name": "Librax",
+   "instructions": "قرص قبل الفطار والعشاء بنصف ساعة",
+   "category": "combination",
+   "evidence": "CHLORDIAZEPOXIDE+CLIDINIUM BROMIDE"
+  },
+  {
+   "index": 277,
+   "name": "Navidoxine",
+   "instructions": "قرص مرتين يوميا",
+   "category": "combination",
+   "evidence": "MECLIZINE+VITAMIN B6"
+  },
+  {
+   "index": 278,
+   "name": "Haemojet",
+   "instructions": "عضل كل 3 أيام",
+   "category": "outside62",
+   "evidence": "ingredient: ferric hydroxide polymaltose, iron"
+  },
+  {
+   "index": 279,
+   "name": "Biovit B12",
+   "instructions": "عضل كل يومين",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 280,
+   "name": "Indomethacin",
+   "instructions": "لبوس يوميا مساء",
+   "category": "outside62",
+   "evidence": "ingredient: indomethacin"
+  },
+  {
+   "index": 281,
+   "name": "Epicogel",
+   "instructions": "ملعقة كبيرة بعد الأكل",
+   "category": "combination",
+   "evidence": "ALUMINIUM HYDROXIDE+DIMETHICONE+MAGNESIUM HYDROXIDE"
+  },
+  {
+   "index": 282,
+   "name": "Zantac",
+   "instructions": "قرص يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: ranitidine"
+  },
+  {
+   "index": 283,
+   "name": "Trosyd",
+   "instructions": "دهان موضعي مرتين يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: tioconazole"
+  },
+  {
+   "index": 284,
+   "name": "Trivarol",
+   "instructions": "عضل كل ثالث يوم",
+   "category": "combination",
+   "evidence": "FOLIC ACID+VITAMIN B1+VITAMIN B6+VITAMIN B12 | VITAMIN B1+VITAMIN B6+VITAMIN B12"
+  },
+  {
+   "index": 285,
+   "name": "Ketrax",
+   "instructions": "ملعقة صباحا كل ثالث يوم",
+   "category": "combination",
+   "evidence": "spelling variant of ketra (ALOE VERA+PANTHENOL+BEES WAX+METHYL PARA)"
+  },
+  {
+   "index": 286,
+   "name": "Mosegor",
+   "instructions": "ملعقة قبل الأكل 3 مرات",
+   "category": "outside62",
+   "evidence": "ingredient: pizotifen hydrogen maleate"
+  },
+  {
+   "index": 287,
+   "name": "Totavit",
+   "instructions": "ملعقة بعد الغداء بساعة",
+   "category": "combination",
+   "evidence": "MULTIVITAMINS+IRON+MANGANESE+COPPER+CHROMIUM+SELENIUM+ZINC+IODINE+MAGNESIUM+POTASSIUM+CHLORID+PHOSPHPOROUS+CALCIUM"
+  },
+  {
+   "index": 288,
+   "name": "Ocumethyl",
+   "instructions": "قطرة 3 مرات",
+   "category": "combination",
+   "evidence": "DIPHENHYDRAMINE+NAPHAZOLINE+ZINC SULPHATE"
+  },
+  {
+   "index": 289,
+   "name": "Doxium",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: calcium dobesilate"
+  },
+  {
+   "index": 290,
+   "name": "Ruta C",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "RUTIN+VITAMIN C"
+  },
+  {
+   "index": 292,
+   "name": "Colona",
+   "instructions": "شريط، قرص قبل الأكل",
+   "category": "combination",
+   "evidence": "MEBEVERINE+SULPIRIDE"
+  },
+  {
+   "index": 293,
+   "name": "Gast-Reg",
+   "instructions": "قرص قبل الأكل",
+   "category": "outside62",
+   "evidence": "ingredient: trimebutine"
+  },
+  {
+   "index": 294,
+   "name": "Zantac",
+   "instructions": "قرص قبل الفطار",
+   "category": "outside62",
+   "evidence": "ingredient: ranitidine"
+  },
+  {
+   "index": 295,
+   "name": "Mixtard",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "INSULIN NEUTRAL HUMAN+INSULIN ISOPHANE PROTAMINE HUMAN"
+  },
+  {
+   "index": 296,
+   "name": "Diabetin",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: pioglitazone"
+  },
+  {
+   "index": 298,
+   "name": "Ursofalc",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "spelling variant of ursofalk, substance: ursodeoxycholic acid"
+  },
+  {
+   "index": 299,
+   "name": "Liverin",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: liver support formula"
+  },
+  {
+   "index": 300,
+   "name": "Conadion",
+   "instructions": "",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 302,
+   "name": "Duphalac",
+   "instructions": "",
+   "category": "outside62",
+   "evidence": "ingredient: lactulose"
+  },
+  {
+   "index": 303,
+   "name": "Neuroton",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "FOLIC ACID+VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12 | VITAMIN B1+VITAMIN B2+VITAMIN B6+VITAMIN B12"
+  },
+  {
+   "index": 304,
+   "name": "Fluvermal",
+   "instructions": "قرص صباحا ومساء لمدة 3 أيام ويعاد بعد أسبوعين",
+   "category": "outside62",
+   "evidence": "ingredient: flubendazole"
+  },
+  {
+   "index": 305,
+   "name": "Enterophar",
+   "instructions": "قرص 3 مرات يوميا",
+   "category": "matching_spelling",
+   "evidence": "spelling variant of layer brand: entophar"
+  },
+  {
+   "index": 306,
+   "name": "Visceralgin",
+   "instructions": "قرص 3 مرات يوميا",
+   "category": "outside62",
+   "evidence": "spelling variant of visceralgine, substance: tiemonium methylsulphate"
+  },
+  {
+   "index": 307,
+   "name": "Theragran-H",
+   "instructions": "",
+   "category": "combination",
+   "evidence": "spelling variant of theragran (MULTIVITAMINS+IRON)"
+  },
+  {
+   "index": 308,
+   "name": "Carbimazole",
+   "instructions": "قرص قبل الأكل 3 مرات يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: carbimazole"
+  },
+  {
+   "index": 309,
+   "name": "Stablon",
+   "instructions": "قرص قبل الأكل 3 مرات يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: tianeptine sodium salt"
+  },
+  {
+   "index": 311,
+   "name": "Nasonex",
+   "instructions": "بخة كل 24 ساعة",
+   "category": "outside62",
+   "evidence": "ingredient: mometasone furoate"
+  },
+  {
+   "index": 312,
+   "name": "Evastine",
+   "instructions": "ملعقة صغيرة صباحا",
+   "category": "outside62",
+   "evidence": "ingredient: ebastine"
+  },
+  {
+   "index": 313,
+   "name": "Bronchovaxom",
+   "instructions": "كيس يوميا",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 314,
+   "name": "Theragran-H",
+   "instructions": "قرص مرة يوميا مساء",
+   "category": "combination",
+   "evidence": "spelling variant of theragran (MULTIVITAMINS+IRON)"
+  },
+  {
+   "index": 316,
+   "name": "Capozide",
+   "instructions": "قرص قبل الفطار أو نصف قرص قبل الفطار",
+   "category": "combination",
+   "evidence": "CAPTOPRIL+HYDROCHLOROTHIAZIDE"
+  },
+  {
+   "index": 317,
+   "name": "Bronchaline",
+   "instructions": "قرص بعد الأكل كل 12 ساعة",
+   "category": "combination",
+   "evidence": "spelling variant of bronchalin (EPHEDRINE+HYDROXYZINE+THEOPHYLLINE)"
+  },
+  {
+   "index": 318,
+   "name": "Diprofos",
+   "instructions": "حقنة عضل واحدة",
+   "category": "combination",
+   "evidence": "BETAMETHASONE DIPROPIONATE+BETAMETHASONE SODIUM PHOSPHATE"
+  },
+  {
+   "index": 320,
+   "name": "Unasyn",
+   "instructions": "قرص كل 12 ساعة",
+   "category": "combination",
+   "evidence": "AMPICILLIN+SULBACTAM"
+  },
+  {
+   "index": 321,
+   "name": "V-Care",
+   "instructions": "تشطيف مهبلي مرتين يوميا",
+   "category": "combination",
+   "evidence": "TEE TREE+GLYCERIN+MENTHOL+PANTHENOL+TRICLOSAN+SALICYLIC ACID"
+  },
+  {
+   "index": 322,
+   "name": "Mebo",
+   "instructions": "كريم خارجي مرتين",
+   "category": "outside62",
+   "evidence": "ingredient: , beta-sitosterol"
+  },
+  {
+   "index": 323,
+   "name": "Alcohol",
+   "instructions": "مسح للسرة يوميا",
+   "category": "other",
+   "evidence": "no catalogue product with this name"
+  },
+  {
+   "index": 325,
+   "name": "Synacthen Depot",
+   "instructions": "عضل اليوم",
+   "category": "outside62",
+   "evidence": "ingredient: tetracosactide"
+  },
+  {
+   "index": 326,
+   "name": "Norflex",
+   "instructions": "عضل كل يوم لمدة 6 أيام",
+   "category": "outside62",
+   "evidence": "ingredient: orphenadrin"
+  },
+  {
+   "index": 328,
+   "name": "Profenazon",
+   "instructions": "كبسولة مرتين يوميا لمدة 5 أيام",
+   "category": "combination",
+   "evidence": "spelling variant of profenazone (CHLORZOXAZONE+IBUPROFEN)"
+  },
+  {
+   "index": 329,
+   "name": "Reparil",
+   "instructions": "2 قرص كل 8 ساعات بعد الأكل",
+   "category": "combination",
+   "evidence": "AESCIN+DIETHYLAMINE SALICYLATE | MENTHOL+CAMPHOR"
+  },
+  {
+   "index": 330,
+   "name": "Dragonor",
+   "instructions": "كبسولة مرتين يوميا",
+   "category": "outside62",
+   "evidence": "ingredient: pregabalin"
+  },
+  {
+   "index": 332,
+   "name": "Alphachymotrypsin",
+   "instructions": "عضل كل يوم لمدة 6 أيام",
+   "category": "outside62",
+   "evidence": "ingredient: chymotrypsin"
+  },
+  {
+   "index": 334,
+   "name": "Profenazon",
+   "instructions": "كبسولة 3 مرات يوميا",
+   "category": "combination",
+   "evidence": "spelling variant of profenazone (CHLORZOXAZONE+IBUPROFEN)"
+  },
+  {
+   "index": 335,
+   "name": "Ketofan SR",
+   "instructions": "كبسولة مرتين",
+   "category": "outside62",
+   "evidence": "ingredient: ketoprofen"
+  }
+ ]
+}
