@@ -18,6 +18,12 @@ published pharmacology. They are not a licensed interaction database and are not
 
 ---
 
+**Licences and data attribution.** The evaluation text derived from the rx-pages dataset is
+CC BY-NC-SA 4.0; the code has no licence chosen yet. The demo patients are synthetic. See
+[`NOTICE.md`](NOTICE.md).
+
+---
+
 ## The Arabic chat (مساعد الصيدلي)
 
 `/chat` is a conversation window in front of the same engine. The pharmacist

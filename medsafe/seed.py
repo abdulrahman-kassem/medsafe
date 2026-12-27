@@ -1,4 +1,7 @@
-"""Demo data: eight patients with real polypharmacy patterns.
+"""Demo data: eight SYNTHETIC patients with realistic polypharmacy patterns.
+
+The names, dates of birth, weights and phone numbers below are invented. No real
+patient data is in this repository.
 
 The clinical content is a sample, not a validated reference. It exists so the
 app opens with something to click. Patients, allergies and prescriptions are

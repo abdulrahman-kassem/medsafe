@@ -55,7 +55,9 @@ def canon(v: str) -> str:
 
 
 def main(path: str = "/workspace/medsafe-eval/results.json"):
-    rows = json.load(open(path))
+    data = json.load(open(path))
+    # evalrun.py writes {"metrics": ..., "rows": [...]}; older dumps were a bare list.
+    rows = data["rows"] if isinstance(data, dict) else data
     tp = fp = fn = 0
     errors = []
     for i, want in GOLD.items():

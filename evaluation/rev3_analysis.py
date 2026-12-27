@@ -13,8 +13,19 @@ import random
 import sys
 from collections import Counter
 
-BASE = "/workspace/medsafe-paper/revision"
-sys.path.insert(0, BASE + "/scripts")
+def _first(*paths):
+    for p in paths:
+        if os.path.exists(p):
+            return p
+    return paths[-1]
+
+
+BASE = os.environ.get("REV_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TEST_JSON = _first(BASE + "/out/test_frozen.json", BASE + "/evaluation/test_frozen.json")
+FRESH_JSON = _first(BASE + "/out/fresh100.json", BASE + "/evaluation/fresh100.json")
+OUT_JSON = os.environ.get("REV_OUT") or (
+    BASE + "/out/rev3_analysis.json" if os.path.isdir(BASE + "/out") else "/tmp/rev3_analysis.json")
+sys.path.insert(0, _first(BASE + "/evaluation", BASE + "/scripts"))
 import freq_rule  # noqa: E402
 
 _GOLD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gold_freq.py")
@@ -216,8 +227,8 @@ def report(name, rows, gold, time_clause):
 
 
 def main():
-    test = json.load(open(BASE + "/out/test_frozen.json"))["rows"]
-    fresh = json.load(open(BASE + "/out/fresh100.json"))["rows"]
+    test = json.load(open(TEST_JSON))["rows"]
+    fresh = json.load(open(FRESH_JSON))["rows"]
 
     out = {}
     out["test"] = report("development test split", test, GOLD, True)
@@ -267,7 +278,7 @@ def main():
         "fresh_ruleA_correct": f["freq_a"]["score"]["correct"],
     }
 
-    json.dump(out, open(BASE + "/out/rev3_analysis.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(out, open(OUT_JSON, "w"), ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in out.items() if k != "hand_labels"}, indent=1, ensure_ascii=False)[:3000])
     print("hand_labels:", json.dumps({k: v for k, v in out["hand_labels"].items()
                                       if k not in ("night_derived",)}, indent=1, ensure_ascii=False))

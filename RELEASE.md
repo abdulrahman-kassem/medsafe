@@ -28,6 +28,9 @@ Reproduce the held-out draw and its numbers:
 The rx-pages parquet files are not redistributed here; they are public at
 https://huggingface.co/datasets/CreativeGeek/rx-pages under CC BY-NC-SA 4.0.
 
+Licences: the evaluation text derived from rx-pages is CC BY-NC-SA 4.0, the code has no licence
+chosen yet, and the demo patients are synthetic. See `NOTICE.md`.
+
 Not in this tree: the .docx/.pdf manuscript sources, and the two judging sheets,
 which ship with the manuscript as supplementary files.
 
