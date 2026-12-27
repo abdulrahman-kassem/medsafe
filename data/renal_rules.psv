@@ -1,0 +1,23 @@
+drug_id|egfr_below|action|advice|mechanism|evidence
+metformin|30|avoid|Stop metformin|Metformin is cleared renally; below an eGFR of 30 it accumulates and lactic acidosis can follow.|Metformin labelling contraindicates use below eGFR 30.
+metformin|45|reduce|Maximum 1000 mg daily and do not start at this eGFR|Reduced renal clearance raises metformin exposure.|Labelling advises a maximum of 1000 mg daily between eGFR 30 and 45.
+spironolactone|30|avoid|Avoid spironolactone|Below an eGFR of 30 potassium retention causes hyperkalaemia.|Spironolactone labelling advises avoiding use in severe renal impairment.
+digoxin|30|reduce|Halve the maintenance dose and check the level|Digoxin is renally cleared, so levels rise as renal function falls.|Digoxin labelling requires dose reduction in renal impairment.
+digoxin|50|monitor|Check the digoxin level and potassium|Reduced clearance begins before eGFR 30.|Standard digoxin monitoring in renal impairment.
+enalapril|30|monitor|Start low, check potassium and creatinine after 1-2 weeks|Reduced renal perfusion plus aldosterone suppression risks hyperkalaemia and acute kidney injury.|ACE inhibitor labelling advises caution in renal impairment.
+captopril|30|reduce|Halve the dose and check potassium and creatinine|Renally cleared, and RAAS blockade reduces glomerular filtration.|Captopril labelling advises reduced doses in renal impairment.
+losartan|30|monitor|Check potassium and creatinine after starting|RAAS blockade reduces filtration and raises potassium.|ARB labelling advises monitoring in renal impairment.
+lithium|60|monitor|Check the lithium level and keep the patient hydrated|Lithium is cleared entirely by the kidney, so levels rise as eGFR falls.|Lithium labelling requires level monitoring in renal impairment.
+methotrexate|60|reduce|Reduce the dose and check the blood count|Methotrexate is renally cleared; accumulation causes marrow suppression and mucositis.|Methotrexate labelling requires dose reduction in renal impairment.
+allopurinol|30|reduce|Start at 100 mg daily and titrate|Oxypurinol, the active metabolite, accumulates in renal impairment.|Allopurinol labelling advises a lower starting dose in renal impairment.
+ciprofloxacin|30|reduce|Reduce the dose or extend the interval|Ciprofloxacin is partly renally cleared and accumulates.|Fluoroquinolone labelling gives renal dose adjustments.
+levofloxacin|50|reduce|Reduce the dose or extend the interval|Levofloxacin is mainly renally cleared.|Levofloxacin labelling gives renal dose adjustments.
+cotrimoxazole|30|avoid|Avoid co-trimoxazole|Trimethoprim accumulates and blocks tubular potassium excretion, risking hyperkalaemia.|Co-trimoxazole labelling advises avoiding use in severe renal impairment.
+tramadol|30|reduce|Extend the interval to 12 hourly and use the lowest dose|Tramadol and its metabolite accumulate in renal impairment, causing sedation and respiratory depression.|Tramadol labelling requires dose interval extension below eGFR 30.
+glimepiride|30|avoid|Prefer insulin or a renally safe agent|Sulfonylurea accumulation causes prolonged hypoglycaemia.|Glimepiride labelling advises avoiding use in severe renal impairment.
+insulin_glargine|45|reduce|Reduce the basal dose by about 20% and monitor glucose|Insulin requirements fall as renal clearance of insulin falls.|Standard practice in advanced renal impairment.
+amoxicillin|30|reduce|Extend the dosing interval to 12 hourly|Amoxicillin is renally cleared and accumulates.|Amoxicillin labelling gives renal dose adjustments.
+cephalexin|30|reduce|Maximum 500 mg twice daily|Cephalexin is almost entirely renally cleared.|Cephalexin labelling gives renal dose adjustments.
+azathioprine|30|reduce|Reduce the dose by a quarter and check the blood count|The active metabolite accumulates in renal impairment and causes marrow suppression.|Azathioprine labelling advises dose reduction in renal impairment.
+furosemide|30|monitor|Higher doses may be needed; check potassium, sodium and creatinine|Loop diuretics act on the luminal side and remain effective in renal impairment, but electrolyte loss increases.|Standard practice in advanced renal impairment.
+hydrochlorothiazide|30|avoid|A thiazide is largely ineffective below eGFR 30|Thiazides lose their natriuretic effect as renal function falls.|Guideline statements on diuretic choice in advanced renal impairment.

@@ -1,0 +1,27 @@
+brand_id,brand_name_en,brand_name_ar,drug_id,form,strength,manufacturer,search_terms
+aspirin_protect,Aspirin Protect,أسبرين بروتكت,aspirin,tablet,100 mg,Bayer,اسبرين بروتكت|aspirin protect 100
+jusprin,Jusprin,جاسبرين,aspirin,tablet,81 mg,America Pharma,jusprin 81
+panadol,Panadol,بنادول,paracetamol,tablet,500 mg,GSK,بانادول|panadol extra
+adol,Adol,أدول,paracetamol,tablet,500 mg,Julphar,ادول ٥٠٠
+esidrex,Esidrex,إسيدريكس,hydrochlorothiazide,tablet,25 mg,Novartis,
+betaloc,Betaloc,بيتالوك,metoprolol,tablet,50 mg,AstraZeneca,بيتالوك زوك
+cordarone,Cordarone,كوردارون,amiodarone,tablet,200 mg,Sanofi,كوردارون
+lantus,Lantus,لانتوس,insulin_glargine,pen,100 IU/mL,Sanofi,
+controloc,Controloc,كونترولوك,pantoprazole,tablet,40 mg,Takeda,كونترولوك ٤٠
+septrin,Septrin,سيبتريم,cotrimoxazole,tablet,480 mg,GSK,سيبتريم فورت
+zoloft,Zoloft,زولوفت,sertraline,tablet,50 mg,Pfizer,زولوفت ٥٠
+methotrexate_ebewe,Methotrexate-Ebewe,ميثوتريكسات إيبيڤي,methotrexate,tablet,2.5 mg,Ebewe,ميثوتريكسات ٢.٥
+lithium_carbonate_300,Lithium Carbonate,ليثيوم كربونات,lithium,tablet,300 mg,Amriya,ليثيوم ٣٠٠
+hostacortin,Hostacortin,هوستاكورتين,prednisolone,tablet,5 mg,Sanofi,هوستاكورتين اتش
+solupred,Solupred,سولوبريد,prednisolone,tablet,20 mg,Sanofi,سولوبريد ٢٠
+isoket,Isoket,إيزوكيت,isosorbide_dinitrate,tablet,10 mg,UCB,ايزوكيت ١٠
+euphyllin,Euphyllin,إيفيلين,theophylline,tablet,200 mg,Takeda,يوفيلين
+ovral,Ovral,أوفرال,ethinylestradiol_levonorgestrel,tablet,0.5/0.05 mg,Pfizer,اوفرال|حبوب منع الحمل
+calcium_sandoz,Calcium Sandoz,كالسيوم ساندوز,calcium_carbonate,tablet,500 mg,Novartis,كالسيوم
+ferrofol,Ferrofol,فيروفول,ferrous_sulfate,tablet,200 mg,Amriya,حديد|ferrous
+valium,Valium,فاليوم,diazepam,tablet,5 mg,Roche,فاليوم ٥|valium 5
+emox,E-Mox,إي موكس,amoxicillin,capsule,500 mg,EIPICO,ايموكس ٥٠٠|e mox 500
+plagrel,Plagrel,بلاجريل,clopidogrel,tablet,75 mg,EVA Pharma,بلاجريل ٧٥|plagrel 75
+spiractin,Spiractin,سبيركتين,spironolactone,tablet,25 mg,October Pharma,سبيركتين ٢٥|spiractin 100
+nitrolingual,Nitrolingual,نيترولينجوال,nitroglycerin,spray,0.4 mg/dose,,نيتروجلسرين|نيتروجليسرين|nitroglycerin|gtn
+haldol,Haldol,هالدول,haloperidol,tablet,5 mg,Janssen,هالوبيريدول|haloperidol

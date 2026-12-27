@@ -1,0 +1,14 @@
+rule_id|condition|match_terms|drug_key|severity|mechanism|management
+cd_hf_nsaid|Heart failure|heart failure|class:NSAID|major|NSAIDs cause sodium and water retention and blunt diuretic action, which decompensates heart failure.|Avoid NSAIDs in heart failure; use paracetamol.
+cd_hf_verapamil|Heart failure|heart failure|verapamil|major|Verapamil is a negative inotrope and can worsen systolic function.|Avoid verapamil in heart failure with reduced ejection fraction; prefer a rate-control option that does not depress contractility.
+cd_ckd_nsaid|Chronic kidney disease|chronic kidney disease|class:NSAID|major|NSAIDs reduce afferent arteriolar prostaglandin tone and can precipitate acute kidney injury on top of chronic impairment.|Avoid NSAIDs in CKD; use paracetamol and review the analgesic plan.
+cd_ulcer_nsaid|Peptic ulcer or gastritis|gastritis|class:NSAID|major|NSAIDs break the gastric mucosal barrier and cause ulceration and bleeding.|Avoid NSAIDs with a history of ulcer or gastritis; if unavoidable add a PPI.
+cd_ulcer_aspirin|Peptic ulcer or gastritis|gastritis|aspirin|major|Even low-dose aspirin causes gastric mucosal injury and bleeding in a patient with gastritis or ulcer history.|Add gastroprotection and review whether the antiplatelet is still indicated.
+cd_ulcer_steroid|Peptic ulcer or gastritis|gastritis|class:Corticosteroid|moderate|Corticosteroids impair mucosal healing and add to ulcer risk.|Add a PPI when a systemic corticosteroid is needed.
+cd_asthma_betablocker|Asthma|asthma|class:Beta blocker|major|Beta blockade can cause bronchospasm; even cardioselective agents carry risk in symptomatic asthma.|Avoid non-selective beta blockers; if a cardioselective agent is essential, use the lowest dose and monitor respiratory symptoms.
+cd_gout_thiazide|Gout|gout|hydrochlorothiazide|major|Thiazides reduce urate excretion and can trigger a gout flare.|Prefer an alternative antihypertensive; if the thiazide is essential, monitor urate.
+cd_gout_loop|Gout|gout|class:Loop diuretic|moderate|Loop diuretics reduce uric acid excretion.|Monitor urate and treat flares; consider an alternative diuretic.
+cd_dm_steroid|Diabetes|type 2 diabetes|class:Corticosteroid|major|Systemic corticosteroids raise blood glucose and can precipitate hyperglycaemia.|Increase glucose monitoring during the course and adjust therapy.
+cd_dm_betablocker|Diabetes|type 2 diabetes|class:Beta blocker|moderate|Beta blockers can mask the warning signs of hypoglycaemia.|Counsel the patient and rely on glucose monitoring rather than symptoms.
+cd_osteoporosis_steroid|Osteoporosis|osteoporosis|class:Corticosteroid|major|Systemic corticosteroids accelerate bone loss and raise fracture risk.|Use the lowest dose for the shortest time and review bone protection.
+cd_hypertension_nsaid|Hypertension|hypertension|class:NSAID|moderate|NSAIDs raise blood pressure and blunt antihypertensive therapy.|Monitor blood pressure during NSAID use; prefer paracetamol.

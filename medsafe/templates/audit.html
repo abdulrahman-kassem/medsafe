@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Audit trail · MedSafe{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div>
+    <h1>Audit trail</h1>
+    <p class="lede">Every acknowledgement, medication change, prescription import and sign-off, newest first.
+      {{ rows|length }} entries shown.</p>
+  </div>
+</div>
+<div class="card">
+  <table>
+    <thead><tr><th>When</th><th>Actor</th><th>Action</th><th>Target</th><th>Detail</th></tr></thead>
+    <tbody>
+    {% for r in rows %}
+      <tr>
+        <td class="small mono">{{ r.ts }}</td>
+        <td class="small">{{ r.actor }}</td>
+        <td><span class="chip ghost">{{ r.action }}</span></td>
+        <td class="small mono">{{ r.target }}</td>
+        <td class="small">{{ r.detail }}</td>
+      </tr>
+    {% else %}
+      <tr><td colspan="5" class="empty">No entries yet.</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

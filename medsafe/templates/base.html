@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}MedSafe{% endblock %}</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">✚</span>
+    <span class="name">MedSafe</span>
+    <span class="sub">medication safety &amp; interaction review</span>
+  </div>
+  <nav>
+    <a href="/chat">المساعد</a>
+    <a href="/" class="{{ 'on' if active == 'dashboard' else '' }}">Dashboard</a>
+    <a href="/patients" class="{{ 'on' if active == 'patients' else '' }}">Patients</a>
+    <a href="/prescriptions" class="{{ 'on' if active == 'prescriptions' else '' }}">Prescriptions</a>
+    <a href="/alerts" class="{{ 'on' if active == 'alerts' else '' }}">Alerts</a>
+    <a href="/audit" class="{{ 'on' if active == 'audit' else '' }}">Audit</a>
+    <a href="/data" class="{{ 'on' if active == 'data' else '' }}">Data</a>
+  </nav>
+  <div class="sample-badge" title="The clinical rules are a hand-built sample, not a licensed reference. The brand dictionary is real: it comes from the open Egyptian Drug Database (CC0-1.0). See the Data page.">
+    Sample clinical data
+  </div>
+</header>
+{% if flash %}<div class="flash">{{ flash }}</div>{% endif %}
+<main>
+{% block content %}{% endblock %}
+</main>
+<footer>
+  <span>MedSafe {{ dataset.version }}</span>
+  <span>{{ dataset.counts.drugs }} substances · {{ dataset.counts.brands }} brands ·
+        {{ dataset.counts.interaction_rules }} interaction rules · {{ dataset.counts.duplicate_rules }} duplicate rules ·
+        {{ dataset.counts.allergy_rules }} cross-reactivity rules · {{ dataset.counts.renal_rules }} renal rules ·
+        {{ dataset.counts.dose_rules }} dose ceilings · {{ dataset.counts.condition_rules }} drug-disease rules</span>
+  <span>Sample data for demonstration. Not a validated clinical reference and not for patient care.</span>
+</footer>
+</body>
+</html>

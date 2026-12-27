@@ -1,0 +1,1576 @@
+{
+ "items": 336,
+ "labelled": 173,
+ "excluded": {
+  "no explicit frequency": 111,
+  "excluded phrase: عند اللزوم": 12,
+  "no instruction": 38,
+  "excluded phrase: يوم بعد يوم": 2
+ },
+ "ambiguous": [
+  [
+   7,
+   "Scopinal",
+   "1 شريط، قرص 3 مرات يوميا قبل الأكل",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   8,
+   "Anazol",
+   "1 شريط، قرص 3 مرات يوميا بعد الأكل",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   13,
+   "Olyview",
+   "بخاخة للفم 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   20,
+   "Novaldol",
+   "قرص يوميا 3 مرات بعد الأكل (للحمى)",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   36,
+   "Diginorm",
+   "قرص 3 مرات يوميا وسط الأكل",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   37,
+   "Eucarbon",
+   "قرص مرتين يوميا بعد الأكل",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   38,
+   "Duspatalin",
+   "كبسولة مرتين يوميا قبل الأكل",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   41,
+   "Fucicort",
+   "مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   43,
+   "Oflam",
+   "3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   45,
+   "Alphintern",
+   "قرص كل 12 ساعة يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   65,
+   "Allzyme",
+   "قرص مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   68,
+   "Stugeron",
+   "قرص 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   71,
+   "Texacort",
+   "دهان 3 مرات يوميا لمدة 5 أيام",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   76,
+   "Soft Line",
+   "مرطب مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   83,
+   "Mucosol Pediatric",
+   "4 سم 3 مرات يوميا لمدة 5 أيام",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   106,
+   "Trimed Flu",
+   "قرص مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   109,
+   "Co-Avazir",
+   "قطرة بالعين مرتين يوميا لمدة أسبوعين",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   114,
+   "Hibiotic",
+   "قرص مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   116,
+   "Brufen",
+   "قرص مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   117,
+   "Powercaps",
+   "كبسولة 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   122,
+   "Isopto Maxitrol",
+   "نقطة للعين مرتين يوميا لمدة 5 أيام",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   123,
+   "Reniclair",
+   "بخاخة للأنف مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   156,
+   "Tabunex",
+   "بخة مرة كل 12 ساعة",
+   "ambiguous, 2 labels fired (once daily/twice daily), took once daily"
+  ],
+  [
+   164,
+   "All-Vent",
+   "ملعقة 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   167,
+   "Cosamine",
+   "دهان مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   168,
+   "Diacerein",
+   "كبسولة مرتين يوميا (30 كبسولة)",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   169,
+   "Flector",
+   "كبسولة مرتين يوميا (20 كبسولة)",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   171,
+   "PK-Merz",
+   "قرص مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   173,
+   "Kellagon",
+   "كبسولة مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   180,
+   "Mucogel",
+   "ملعقة كبيرة 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   193,
+   "Dinitra",
+   "يخلط مع Liposome base و Neo-Anoproct، دهان مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   194,
+   "Liposome Base",
+   "2 عبوة، يخلط مع Dinitra و Neo-Anoproct، دهان مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   195,
+   "Neo-Anoproct",
+   "يخلط مع Dinitra و Liposome base، دهان مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   246,
+   "Eucal",
+   "دهان 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   270,
+   "Gaptin",
+   "كبسولة مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   277,
+   "Navidoxine",
+   "قرص مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   283,
+   "Trosyd",
+   "دهان موضعي مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   305,
+   "Enterophar",
+   "قرص 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   306,
+   "Visceralgin",
+   "قرص 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   308,
+   "Carbimazole",
+   "قرص قبل الأكل 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   309,
+   "Stablon",
+   "قرص قبل الأكل 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   321,
+   "V-Care",
+   "تشطيف مهبلي مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   327,
+   "Olfen",
+   "قرص 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ],
+  [
+   328,
+   "Profenazon",
+   "كبسولة مرتين يوميا لمدة 5 أيام",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   330,
+   "Dragonor",
+   "كبسولة مرتين يوميا",
+   "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  ],
+  [
+   333,
+   "Solupred",
+   "قرص 3 مرات لمدة 3 أيام ثم مرتين لمدة 3 أيام ثم مرة لمدة 3 أيام",
+   "ambiguous, 3 labels fired (once daily/three times daily/twice daily), took twice daily"
+  ],
+  [
+   334,
+   "Profenazon",
+   "كبسولة 3 مرات يوميا",
+   "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  ]
+ ],
+ "score": {
+  "labelled": 173,
+  "correct": 163,
+  "precision": 0.994,
+  "recall": 0.942,
+  "f1": 0.967,
+  "errors": [
+   [
+    30,
+    "Haemojet",
+    "once daily",
+    "MISS"
+   ],
+   [
+    144,
+    "Anti-Cox II",
+    "once daily",
+    "MISS"
+   ],
+   [
+    145,
+    "Escita",
+    "once daily",
+    "MISS"
+   ],
+   [
+    146,
+    "Amipride",
+    "once daily",
+    "MISS"
+   ],
+   [
+    147,
+    "Zolam",
+    "once daily",
+    "MISS"
+   ],
+   [
+    156,
+    "Tabunex",
+    "once daily",
+    "twice daily"
+   ],
+   [
+    163,
+    "Zithrocin",
+    "once daily",
+    "MISS"
+   ],
+   [
+    279,
+    "Biovit B12",
+    "once daily",
+    "MISS"
+   ],
+   [
+    326,
+    "Norflex",
+    "once daily",
+    "MISS"
+   ],
+   [
+    332,
+    "Alphachymotrypsin",
+    "once daily",
+    "MISS"
+   ]
+  ]
+ },
+ "audit": [
+  {
+   "index": 3,
+   "name": "Augmentin",
+   "instructions": "فوار كل 12 ساعة بعد الأكل (5 أكياس)",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 4,
+   "name": "Flagyl",
+   "instructions": "2 شريط، قرص كل 8 ساعات بعد الأكل",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 6,
+   "name": "Colospasmin",
+   "instructions": "1 شريط، قرص كل 12 ساعة قبل الأكل",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 7,
+   "name": "Scopinal",
+   "instructions": "1 شريط، قرص 3 مرات يوميا قبل الأكل",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 8,
+   "name": "Anazol",
+   "instructions": "1 شريط، قرص 3 مرات يوميا بعد الأكل",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 10,
+   "name": "Dormival",
+   "instructions": "2 كبسولة قبل النوم بساعة",
+   "label": "at night",
+   "why": "time"
+  },
+  {
+   "index": 11,
+   "name": "Ketolac",
+   "instructions": "قرص كل 12 ساعة بعد الأكل",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 12,
+   "name": "Betaserc",
+   "instructions": "قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 13,
+   "name": "Olyview",
+   "instructions": "بخاخة للفم 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 15,
+   "name": "Cefzim",
+   "instructions": "2 فيال، تحل في 4 سم ثم 2 سم عضل كل 12 ساعة بعد عمل اختبار حساسية",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 19,
+   "name": "Zithromax",
+   "instructions": "كبسولة يوميا مرة لمدة 6 أيام فقط (لوقف نشاط الكورونا)",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 20,
+   "name": "Novaldol",
+   "instructions": "قرص يوميا 3 مرات بعد الأكل (للحمى)",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 23,
+   "name": "Vitacid C",
+   "instructions": "حبة واحدة يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 24,
+   "name": "Vit D3",
+   "instructions": "حبة واحدة يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 25,
+   "name": "Sirdalud",
+   "instructions": "قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 27,
+   "name": "Arythrex",
+   "instructions": "قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 28,
+   "name": "Alphintern",
+   "instructions": "قرص قبل الأكل بساعة 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 29,
+   "name": "Remeron",
+   "instructions": "1/2 قرص قبل النوم مساء",
+   "label": "at night",
+   "why": "time"
+  },
+  {
+   "index": 30,
+   "name": "Haemojet",
+   "instructions": "3 أمبولات تضاف على 250 سم محلول ملح وريد ببطء كل يومين",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 33,
+   "name": "Medexaflam",
+   "instructions": "حقنة عضل يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 35,
+   "name": "Recoxibright",
+   "instructions": "قرص كل 24 ساعة",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 36,
+   "name": "Diginorm",
+   "instructions": "قرص 3 مرات يوميا وسط الأكل",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 37,
+   "name": "Eucarbon",
+   "instructions": "قرص مرتين يوميا بعد الأكل",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 38,
+   "name": "Duspatalin",
+   "instructions": "كبسولة مرتين يوميا قبل الأكل",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 39,
+   "name": "Atarax",
+   "instructions": "حبة عند النوم",
+   "label": "at night",
+   "why": "time"
+  },
+  {
+   "index": 40,
+   "name": "Cetirizine",
+   "instructions": "حبة صباحا مرة يوميا",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 41,
+   "name": "Fucicort",
+   "instructions": "مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 43,
+   "name": "Oflam",
+   "instructions": "3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 44,
+   "name": "Ciproquin",
+   "instructions": "قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 45,
+   "name": "Alphintern",
+   "instructions": "قرص كل 12 ساعة يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 47,
+   "name": "Methyltechno",
+   "instructions": "لزقة على اللسان يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 49,
+   "name": "Levohistam",
+   "instructions": "قرص ليلا",
+   "label": "at night",
+   "why": "time"
+  },
+  {
+   "index": 65,
+   "name": "Allzyme",
+   "instructions": "قرص مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 66,
+   "name": "Etoricoxib",
+   "instructions": "قرص مرة يوميا",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 68,
+   "name": "Stugeron",
+   "instructions": "قرص 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 69,
+   "name": "Cervitam",
+   "instructions": "كبسولة كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 71,
+   "name": "Texacort",
+   "instructions": "دهان 3 مرات يوميا لمدة 5 أيام",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 74,
+   "name": "Biovit B12",
+   "instructions": "كل أسبوع",
+   "label": "once weekly",
+   "why": "interval"
+  },
+  {
+   "index": 75,
+   "name": "Topigent",
+   "instructions": "غسول مرة يوميا",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 76,
+   "name": "Soft Line",
+   "instructions": "مرطب مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 80,
+   "name": "Augmentin",
+   "instructions": "كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 81,
+   "name": "Wetdon",
+   "instructions": "كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 82,
+   "name": "Cataflam",
+   "instructions": "قرص كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 83,
+   "name": "Mucosol Pediatric",
+   "instructions": "4 سم 3 مرات يوميا لمدة 5 أيام",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 90,
+   "name": "Megamox",
+   "instructions": "قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 91,
+   "name": "Dispercam",
+   "instructions": "قرص بعد الفطار يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 92,
+   "name": "Mucotec",
+   "instructions": "كبسولة كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 97,
+   "name": "Clavimox",
+   "instructions": "قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 98,
+   "name": "Ambezim",
+   "instructions": "قرص 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 99,
+   "name": "Neuroton",
+   "instructions": "قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 100,
+   "name": "Foradil",
+   "instructions": "كبسولة للشفط 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 101,
+   "name": "Spiriva",
+   "instructions": "كبسولة للشفط كل 24 ساعة (شريط واحد)",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 104,
+   "name": "Lasilactone",
+   "instructions": "نصف قرص على الريق يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 105,
+   "name": "Methabiogen",
+   "instructions": "قرص كل 24 ساعة صباحا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 106,
+   "name": "Trimed Flu",
+   "instructions": "قرص مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 107,
+   "name": "Meramerix",
+   "instructions": "قرص كل 24 ساعة",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 108,
+   "name": "Orchinohist",
+   "instructions": "قطرة بالعين مرة يوميا لمدة أسبوع",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 109,
+   "name": "Co-Avazir",
+   "instructions": "قطرة بالعين مرتين يوميا لمدة أسبوعين",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 112,
+   "name": "Inderal",
+   "instructions": "قرص 3 مرات بعد الأكل",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 114,
+   "name": "Hibiotic",
+   "instructions": "قرص مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 115,
+   "name": "Bronchicum",
+   "instructions": "ملعقتين كبار كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 116,
+   "name": "Brufen",
+   "instructions": "قرص مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 117,
+   "name": "Powercaps",
+   "instructions": "كبسولة 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 119,
+   "name": "Arcalion",
+   "instructions": "2 قرص بعد الغداء يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 120,
+   "name": "Spectone",
+   "instructions": "قرص قبل الغداء يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 122,
+   "name": "Isopto Maxitrol",
+   "instructions": "نقطة للعين مرتين يوميا لمدة 5 أيام",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 123,
+   "name": "Reniclair",
+   "instructions": "بخاخة للأنف مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 124,
+   "name": "Ferrotonic",
+   "instructions": "قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 125,
+   "name": "Pronto",
+   "instructions": "كيس على كوب ماء مرة واحدة بالنهار",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 126,
+   "name": "Omepak",
+   "instructions": "قرص على الريق يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 128,
+   "name": "Ranitak",
+   "instructions": "قرص بعد العشاء يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 129,
+   "name": "Cataflam",
+   "instructions": "1 أمبول عضل يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 131,
+   "name": "Velosef",
+   "instructions": "حبة كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 139,
+   "name": "Ultra Calce",
+   "instructions": "قرص يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 143,
+   "name": "Livial",
+   "instructions": "قرص يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 144,
+   "name": "Anti-Cox II",
+   "instructions": "مرة مساء",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 145,
+   "name": "Escita",
+   "instructions": "مرة مساء",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 146,
+   "name": "Amipride",
+   "instructions": "مرة مساء",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 147,
+   "name": "Zolam",
+   "instructions": "مرة مساء",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 153,
+   "name": "Elonda",
+   "instructions": "نصف قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 156,
+   "name": "Tabunex",
+   "instructions": "بخة مرة كل 12 ساعة",
+   "label": "once daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took once daily"
+  },
+  {
+   "index": 160,
+   "name": "Dexamethasone",
+   "instructions": "حقنة عضل كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 161,
+   "name": "Dalacin",
+   "instructions": "دهان مرة يوميا",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 162,
+   "name": "Concor Plus",
+   "instructions": "قرص كل 24 ساعة",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 163,
+   "name": "Zithrocin",
+   "instructions": "قرص كل يوم",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 164,
+   "name": "All-Vent",
+   "instructions": "ملعقة 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 167,
+   "name": "Cosamine",
+   "instructions": "دهان مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 168,
+   "name": "Diacerein",
+   "instructions": "كبسولة مرتين يوميا (30 كبسولة)",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 169,
+   "name": "Flector",
+   "instructions": "كبسولة مرتين يوميا (20 كبسولة)",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 170,
+   "name": "Anti-Cox II",
+   "instructions": "قرص يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 171,
+   "name": "PK-Merz",
+   "instructions": "قرص مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 172,
+   "name": "Tavacin",
+   "instructions": "قرص يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 173,
+   "name": "Kellagon",
+   "instructions": "كبسولة مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 175,
+   "name": "Cefotax",
+   "instructions": "حقنة عضل كل 24 ساعة",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 176,
+   "name": "Biomox",
+   "instructions": "كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 179,
+   "name": "Biodroxil",
+   "instructions": "كبسولة كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 180,
+   "name": "Mucogel",
+   "instructions": "ملعقة كبيرة 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 182,
+   "name": "Flumox",
+   "instructions": "عضل يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 183,
+   "name": "Voltaren",
+   "instructions": "عضل يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 185,
+   "name": "Marcofen",
+   "instructions": "قرص 3 مرات بعد الأكل",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 186,
+   "name": "Arcalion",
+   "instructions": "قرص مرتين في اليوم",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 187,
+   "name": "E-Mox",
+   "instructions": "كبسولة كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 188,
+   "name": "Flopadex",
+   "instructions": "كبسولة يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 189,
+   "name": "Vesicare",
+   "instructions": "قرص يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 190,
+   "name": "Quinabiotic",
+   "instructions": "قرص يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 191,
+   "name": "Duricef",
+   "instructions": "كبسولة كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 192,
+   "name": "Oflam",
+   "instructions": "قرص 3 مرات بعد الأكل",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 193,
+   "name": "Dinitra",
+   "instructions": "يخلط مع Liposome base و Neo-Anoproct، دهان مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 194,
+   "name": "Liposome Base",
+   "instructions": "2 عبوة، يخلط مع Dinitra و Neo-Anoproct، دهان مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 195,
+   "name": "Neo-Anoproct",
+   "instructions": "يخلط مع Dinitra و Liposome base، دهان مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 196,
+   "name": "Sulbin",
+   "instructions": "4 فيال، حقنة بالعضل كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 205,
+   "name": "Sparcin",
+   "instructions": "2 قرص أول يوم ثم قرص كل 24 ساعة",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 207,
+   "name": "Tavegyl",
+   "instructions": "ملعقة صغيرة مرتين",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 208,
+   "name": "Ceclor",
+   "instructions": "5 سم مرتين",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 209,
+   "name": "Ultragriseofulvin",
+   "instructions": "نصف قرص بعد الأكل مرتين",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 210,
+   "name": "Cutistad",
+   "instructions": "رش موضعي مرتين",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 212,
+   "name": "Uricol Plus",
+   "instructions": "كيس 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 213,
+   "name": "Ciprodiazole",
+   "instructions": "قرص مرتين",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 214,
+   "name": "Spasmo-Amrase",
+   "instructions": "قرص 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 217,
+   "name": "Centalify",
+   "instructions": "قرص ليلا",
+   "label": "at night",
+   "why": "time"
+  },
+  {
+   "index": 218,
+   "name": "Achtenon",
+   "instructions": "قرص ليلا",
+   "label": "at night",
+   "why": "time"
+  },
+  {
+   "index": 219,
+   "name": "Aironyl",
+   "instructions": "5 سم 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 220,
+   "name": "Predsol Forte",
+   "instructions": "5 سم مرتين",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 221,
+   "name": "Cefaxon",
+   "instructions": "5 سم حقنة عضل كل 24 ساعة",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 224,
+   "name": "Rowatinex",
+   "instructions": "كبسولة كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 225,
+   "name": "Proximol",
+   "instructions": "فوار كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 226,
+   "name": "Kellagon",
+   "instructions": "كبسولة كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 228,
+   "name": "Ferrotron",
+   "instructions": "كبسولة يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 234,
+   "name": "Vibramycin",
+   "instructions": "كبسولة مرتين",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 239,
+   "name": "Mentholax",
+   "instructions": "قرص مرتين",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 240,
+   "name": "Spasmo-Amrase",
+   "instructions": "قرص 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 242,
+   "name": "Healsec",
+   "instructions": "كبسولة كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 243,
+   "name": "Midodrine",
+   "instructions": "قرص 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 244,
+   "name": "Feldene",
+   "instructions": "6 أمبول، 2 أمبول في سرنجة واحدة حقن يوميا لمدة 3 أيام",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 245,
+   "name": "Sigmafenac SR",
+   "instructions": "كبسولة كل 24 ساعة بعد الغداء لمدة 10 أيام",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 246,
+   "name": "Eucal",
+   "instructions": "دهان 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 255,
+   "name": "Olfen",
+   "instructions": "أمبول عضل كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 256,
+   "name": "Flamifast",
+   "instructions": "كيس كل 12 ساعة بعد الأكل",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 261,
+   "name": "Unictam",
+   "instructions": "حقنة عضل كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 262,
+   "name": "Brufen",
+   "instructions": "5 سم كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 263,
+   "name": "Sine Up",
+   "instructions": "4 سم كل 8 ساعات",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 266,
+   "name": "Unasyn",
+   "instructions": "علبة، قرص بعد الأكل كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 270,
+   "name": "Gaptin",
+   "instructions": "كبسولة مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 277,
+   "name": "Navidoxine",
+   "instructions": "قرص مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 279,
+   "name": "Biovit B12",
+   "instructions": "عضل كل يومين",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 280,
+   "name": "Indomethacin",
+   "instructions": "لبوس يوميا مساء",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 282,
+   "name": "Zantac",
+   "instructions": "قرص يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 283,
+   "name": "Trosyd",
+   "instructions": "دهان موضعي مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 286,
+   "name": "Mosegor",
+   "instructions": "ملعقة قبل الأكل 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 288,
+   "name": "Ocumethyl",
+   "instructions": "قطرة 3 مرات",
+   "label": "three times daily",
+   "why": "count"
+  },
+  {
+   "index": 305,
+   "name": "Enterophar",
+   "instructions": "قرص 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 306,
+   "name": "Visceralgin",
+   "instructions": "قرص 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 308,
+   "name": "Carbimazole",
+   "instructions": "قرص قبل الأكل 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 309,
+   "name": "Stablon",
+   "instructions": "قرص قبل الأكل 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 311,
+   "name": "Nasonex",
+   "instructions": "بخة كل 24 ساعة",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 313,
+   "name": "Bronchovaxom",
+   "instructions": "كيس يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 314,
+   "name": "Theragran-H",
+   "instructions": "قرص مرة يوميا مساء",
+   "label": "once daily",
+   "why": "count"
+  },
+  {
+   "index": 315,
+   "name": "Calcimat",
+   "instructions": "كبسولة يوميا بعد الأكل",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 317,
+   "name": "Bronchaline",
+   "instructions": "قرص بعد الأكل كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 320,
+   "name": "Unasyn",
+   "instructions": "قرص كل 12 ساعة",
+   "label": "twice daily",
+   "why": "interval"
+  },
+  {
+   "index": 321,
+   "name": "V-Care",
+   "instructions": "تشطيف مهبلي مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 322,
+   "name": "Mebo",
+   "instructions": "كريم خارجي مرتين",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 323,
+   "name": "Alcohol",
+   "instructions": "مسح للسرة يوميا",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 326,
+   "name": "Norflex",
+   "instructions": "عضل كل يوم لمدة 6 أيام",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 327,
+   "name": "Olfen",
+   "instructions": "قرص 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 328,
+   "name": "Profenazon",
+   "instructions": "كبسولة مرتين يوميا لمدة 5 أيام",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 329,
+   "name": "Reparil",
+   "instructions": "2 قرص كل 8 ساعات بعد الأكل",
+   "label": "three times daily",
+   "why": "interval"
+  },
+  {
+   "index": 330,
+   "name": "Dragonor",
+   "instructions": "كبسولة مرتين يوميا",
+   "label": "twice daily",
+   "why": "ambiguous, 2 labels fired (once daily/twice daily), took twice daily"
+  },
+  {
+   "index": 331,
+   "name": "Healsec",
+   "instructions": "كبسولة مرتين قبل الأكل",
+   "label": "twice daily",
+   "why": "count"
+  },
+  {
+   "index": 332,
+   "name": "Alphachymotrypsin",
+   "instructions": "عضل كل يوم لمدة 6 أيام",
+   "label": "once daily",
+   "why": "interval"
+  },
+  {
+   "index": 333,
+   "name": "Solupred",
+   "instructions": "قرص 3 مرات لمدة 3 أيام ثم مرتين لمدة 3 أيام ثم مرة لمدة 3 أيام",
+   "label": "twice daily",
+   "why": "ambiguous, 3 labels fired (once daily/three times daily/twice daily), took twice daily"
+  },
+  {
+   "index": 334,
+   "name": "Profenazon",
+   "instructions": "كبسولة 3 مرات يوميا",
+   "label": "three times daily",
+   "why": "ambiguous, 2 labels fired (once daily/three times daily), took three times daily"
+  },
+  {
+   "index": 335,
+   "name": "Ketofan SR",
+   "instructions": "كبسولة مرتين",
+   "label": "twice daily",
+   "why": "count"
+  }
+ ]
+}

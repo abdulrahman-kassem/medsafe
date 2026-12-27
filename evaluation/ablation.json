@@ -1,0 +1,492 @@
+{
+ "postfix_shipped": {
+  "documents": 31,
+  "items": 118,
+  "resolved": 13,
+  "resolved_pct": 11.0,
+  "resolved_exact": 11,
+  "resolved_generic": 0,
+  "resolved_fuzzy": 2,
+  "flagged": 111,
+  "flagged_pct": 94.1,
+  "flag_reasons": {
+   "no catalogue match": 105,
+   "no dose found in the line": 4,
+   "approximate match on 'emoxclav'": 1,
+   "approximate match on 'diclac 75'": 1
+  },
+  "form_scoreable": 98,
+  "form_correct": 70,
+  "form_pct": 71.4,
+  "strength_scoreable": 41,
+  "strength_correct_raw": 35,
+  "strength_correct": 39,
+  "strength_pct": 95.1,
+  "strength_absent": 77,
+  "strength_absent_ok": 77,
+  "strength_absent_pct": 100.0,
+  "freq_produced": 68,
+  "build": "/tmp/abl/postfix_shipped",
+  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "ids_file": null,
+  "frequency": {
+   "labelled": 66,
+   "correct": 64,
+   "precision": 0.97,
+   "recall": 0.97,
+   "f1": 0.97,
+   "errors": [
+    [
+     13,
+     "Plavix",
+     "once daily",
+     "at night"
+    ],
+    [
+     95,
+     "Enterogermina",
+     "once daily",
+     "twice daily"
+    ]
+   ]
+  }
+ },
+ "revert_decimal": {
+  "documents": 31,
+  "items": 118,
+  "resolved": 13,
+  "resolved_pct": 11.0,
+  "resolved_exact": 11,
+  "resolved_generic": 0,
+  "resolved_fuzzy": 2,
+  "flagged": 111,
+  "flagged_pct": 94.1,
+  "flag_reasons": {
+   "no catalogue match": 105,
+   "no dose found in the line": 4,
+   "approximate match on 'emoxclav'": 1,
+   "approximate match on 'diclac 75'": 1
+  },
+  "form_scoreable": 98,
+  "form_correct": 70,
+  "form_pct": 71.4,
+  "strength_scoreable": 41,
+  "strength_correct_raw": 32,
+  "strength_correct": 36,
+  "strength_pct": 87.8,
+  "strength_absent": 77,
+  "strength_absent_ok": 77,
+  "strength_absent_pct": 100.0,
+  "freq_produced": 68,
+  "build": "/tmp/abl/revert_decimal",
+  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "ids_file": null,
+  "frequency": {
+   "labelled": 66,
+   "correct": 64,
+   "precision": 0.97,
+   "recall": 0.97,
+   "f1": 0.97,
+   "errors": [
+    [
+     13,
+     "Plavix",
+     "once daily",
+     "at night"
+    ],
+    [
+     95,
+     "Enterogermina",
+     "once daily",
+     "twice daily"
+    ]
+   ]
+  }
+ },
+ "revert_bare_daily": {
+  "documents": 31,
+  "items": 118,
+  "resolved": 13,
+  "resolved_pct": 11.0,
+  "resolved_exact": 11,
+  "resolved_generic": 0,
+  "resolved_fuzzy": 2,
+  "flagged": 111,
+  "flagged_pct": 94.1,
+  "flag_reasons": {
+   "no catalogue match": 105,
+   "no dose found in the line": 4,
+   "approximate match on 'emoxclav'": 1,
+   "approximate match on 'diclac 75'": 1
+  },
+  "form_scoreable": 98,
+  "form_correct": 70,
+  "form_pct": 71.4,
+  "strength_scoreable": 41,
+  "strength_correct_raw": 35,
+  "strength_correct": 39,
+  "strength_pct": 95.1,
+  "strength_absent": 77,
+  "strength_absent_ok": 77,
+  "strength_absent_pct": 100.0,
+  "freq_produced": 60,
+  "build": "/tmp/abl/revert_bare_daily",
+  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "ids_file": null,
+  "frequency": {
+   "labelled": 66,
+   "correct": 56,
+   "precision": 0.966,
+   "recall": 0.848,
+   "f1": 0.903,
+   "errors": [
+    [
+     2,
+     "Zurcal",
+     "once daily",
+     "MISS"
+    ],
+    [
+     12,
+     "Crestor",
+     "once daily",
+     "MISS"
+    ],
+    [
+     13,
+     "Plavix",
+     "once daily",
+     "at night"
+    ],
+    [
+     52,
+     "D-Dep",
+     "once daily",
+     "MISS"
+    ],
+    [
+     55,
+     "Nebula Hair Tonic",
+     "once daily",
+     "MISS"
+    ],
+    [
+     69,
+     "Capixy Tonic",
+     "once daily",
+     "MISS"
+    ],
+    [
+     72,
+     "Tavacin",
+     "once daily",
+     "MISS"
+    ],
+    [
+     87,
+     "Methyltechno",
+     "once daily",
+     "MISS"
+    ],
+    [
+     95,
+     "Enterogermina",
+     "once daily",
+     "twice daily"
+    ],
+    [
+     103,
+     "Gaptin",
+     "once daily",
+     "MISS"
+    ]
+   ]
+  }
+ },
+ "revert_night_word": {
+  "documents": 31,
+  "items": 118,
+  "resolved": 13,
+  "resolved_pct": 11.0,
+  "resolved_exact": 11,
+  "resolved_generic": 0,
+  "resolved_fuzzy": 2,
+  "flagged": 111,
+  "flagged_pct": 94.1,
+  "flag_reasons": {
+   "no catalogue match": 105,
+   "no dose found in the line": 4,
+   "approximate match on 'emoxclav'": 1,
+   "approximate match on 'diclac 75'": 1
+  },
+  "form_scoreable": 98,
+  "form_correct": 70,
+  "form_pct": 71.4,
+  "strength_scoreable": 41,
+  "strength_correct_raw": 35,
+  "strength_correct": 39,
+  "strength_pct": 95.1,
+  "strength_absent": 77,
+  "strength_absent_ok": 77,
+  "strength_absent_pct": 100.0,
+  "freq_produced": 65,
+  "build": "/tmp/abl/revert_night_word",
+  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "ids_file": null,
+  "frequency": {
+   "labelled": 66,
+   "correct": 63,
+   "precision": 0.969,
+   "recall": 0.955,
+   "f1": 0.962,
+   "errors": [
+    [
+     13,
+     "Plavix",
+     "once daily",
+     "at night"
+    ],
+    [
+     73,
+     "Viatrazo",
+     "at night",
+     "MISS"
+    ],
+    [
+     95,
+     "Enterogermina",
+     "once daily",
+     "twice daily"
+    ]
+   ]
+  }
+ },
+ "revert_weekly": {
+  "documents": 31,
+  "items": 118,
+  "resolved": 13,
+  "resolved_pct": 11.0,
+  "resolved_exact": 11,
+  "resolved_generic": 0,
+  "resolved_fuzzy": 2,
+  "flagged": 111,
+  "flagged_pct": 94.1,
+  "flag_reasons": {
+   "no catalogue match": 105,
+   "no dose found in the line": 4,
+   "approximate match on 'emoxclav'": 1,
+   "approximate match on 'diclac 75'": 1
+  },
+  "form_scoreable": 98,
+  "form_correct": 70,
+  "form_pct": 71.4,
+  "strength_scoreable": 41,
+  "strength_correct_raw": 35,
+  "strength_correct": 39,
+  "strength_pct": 95.1,
+  "strength_absent": 77,
+  "strength_absent_ok": 77,
+  "strength_absent_pct": 100.0,
+  "freq_produced": 66,
+  "build": "/tmp/abl/revert_weekly",
+  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "ids_file": null,
+  "frequency": {
+   "labelled": 66,
+   "correct": 62,
+   "precision": 0.969,
+   "recall": 0.939,
+   "f1": 0.954,
+   "errors": [
+    [
+     13,
+     "Plavix",
+     "once daily",
+     "at night"
+    ],
+    [
+     95,
+     "Enterogermina",
+     "once daily",
+     "twice daily"
+    ],
+    [
+     99,
+     "Depovit",
+     "once weekly",
+     "MISS"
+    ],
+    [
+     102,
+     "Devarol",
+     "once weekly",
+     "MISS"
+    ]
+   ]
+  }
+ },
+ "add_daily_before_night": {
+  "documents": 31,
+  "items": 118,
+  "resolved": 13,
+  "resolved_pct": 11.0,
+  "resolved_exact": 11,
+  "resolved_generic": 0,
+  "resolved_fuzzy": 2,
+  "flagged": 111,
+  "flagged_pct": 94.1,
+  "flag_reasons": {
+   "no catalogue match": 105,
+   "no dose found in the line": 4,
+   "approximate match on 'emoxclav'": 1,
+   "approximate match on 'diclac 75'": 1
+  },
+  "form_scoreable": 98,
+  "form_correct": 70,
+  "form_pct": 71.4,
+  "strength_scoreable": 41,
+  "strength_correct_raw": 35,
+  "strength_correct": 39,
+  "strength_pct": 95.1,
+  "strength_absent": 77,
+  "strength_absent_ok": 77,
+  "strength_absent_pct": 100.0,
+  "freq_produced": 68,
+  "build": "/tmp/abl/add_daily_before_night",
+  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "ids_file": null,
+  "frequency": {
+   "labelled": 66,
+   "correct": 65,
+   "precision": 0.985,
+   "recall": 0.985,
+   "f1": 0.985,
+   "errors": [
+    [
+     95,
+     "Enterogermina",
+     "once daily",
+     "twice daily"
+    ]
+   ]
+  }
+ },
+ "revert_all_four": {
+  "documents": 31,
+  "items": 118,
+  "resolved": 13,
+  "resolved_pct": 11.0,
+  "resolved_exact": 11,
+  "resolved_generic": 0,
+  "resolved_fuzzy": 2,
+  "flagged": 111,
+  "flagged_pct": 94.1,
+  "flag_reasons": {
+   "no catalogue match": 105,
+   "no dose found in the line": 4,
+   "approximate match on 'emoxclav'": 1,
+   "approximate match on 'diclac 75'": 1
+  },
+  "form_scoreable": 98,
+  "form_correct": 70,
+  "form_pct": 71.4,
+  "strength_scoreable": 41,
+  "strength_correct_raw": 32,
+  "strength_correct": 36,
+  "strength_pct": 87.8,
+  "strength_absent": 77,
+  "strength_absent_ok": 77,
+  "strength_absent_pct": 100.0,
+  "freq_produced": 55,
+  "build": "/tmp/abl/revert_all_four",
+  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "ids_file": null,
+  "frequency": {
+   "labelled": 66,
+   "correct": 53,
+   "precision": 0.964,
+   "recall": 0.803,
+   "f1": 0.876,
+   "errors": [
+    [
+     2,
+     "Zurcal",
+     "once daily",
+     "MISS"
+    ],
+    [
+     12,
+     "Crestor",
+     "once daily",
+     "MISS"
+    ],
+    [
+     13,
+     "Plavix",
+     "once daily",
+     "at night"
+    ],
+    [
+     52,
+     "D-Dep",
+     "once daily",
+     "MISS"
+    ],
+    [
+     55,
+     "Nebula Hair Tonic",
+     "once daily",
+     "MISS"
+    ],
+    [
+     69,
+     "Capixy Tonic",
+     "once daily",
+     "MISS"
+    ],
+    [
+     72,
+     "Tavacin",
+     "once daily",
+     "MISS"
+    ],
+    [
+     73,
+     "Viatrazo",
+     "at night",
+     "MISS"
+    ],
+    [
+     87,
+     "Methyltechno",
+     "once daily",
+     "MISS"
+    ],
+    [
+     95,
+     "Enterogermina",
+     "once daily",
+     "twice daily"
+    ],
+    [
+     99,
+     "Depovit",
+     "once weekly",
+     "MISS"
+    ],
+    [
+     102,
+     "Devarol",
+     "once weekly",
+     "MISS"
+    ],
+    [
+     103,
+     "Gaptin",
+     "once daily",
+     "MISS"
+    ]
+   ]
+  }
+ }
+}

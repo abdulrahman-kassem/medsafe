@@ -1,0 +1,42 @@
+drug_id|unit|max_single|max_daily|note|evidence
+paracetamol|mg|1000|4000|At least 4 hours between doses; lower the ceiling in liver disease and low body weight.|Paracetamol labelling: 4 g daily maximum for adults.
+ibuprofen|mg|800|2400|Use the lowest effective dose; 1200 mg daily is the usual non-prescription ceiling.|Ibuprofen labelling: 2400 mg daily maximum.
+diclofenac|mg|50|150|150 mg daily is the ceiling for the oral form.|Diclofenac labelling: 150 mg daily maximum.
+naproxen|mg|500|1250|1250 mg daily on day one only, then 1000 mg.|Naproxen labelling maximum daily dose.
+ketorolac|mg|30|120|Maximum 5 days in total, whatever the route.|Ketorolac labelling: 120 mg daily, 5 day limit.
+tramadol|mg|100|400|Reduce the ceiling in older patients and in renal impairment.|Tramadol labelling: 400 mg daily maximum.
+aspirin|mg|1000|4000|Analgesic doses only; low-dose antiplatelet use is 75-100 mg daily.|Aspirin labelling: 4 g daily maximum for pain.
+enalapril|mg|40|40|Twice daily dosing at the top of the range.|Enalapril labelling maximum.
+captopril|mg|50|150|Three divided doses at the top of the range.|Captopril labelling maximum.
+losartan|mg|100|100|Once or twice daily.|Losartan labelling maximum.
+metoprolol|mg|200|400|Tartrate and succinate forms differ in daily maximum.|Metoprolol labelling maximum.
+bisoprolol|mg|10|20|Heart failure titration rarely goes above 10 mg.|Bisoprolol labelling maximum.
+amlodipine|mg|10|10|Once daily.|Amlodipine labelling maximum.
+verapamil|mg|160|480|Three divided doses at the top of the range.|Verapamil labelling maximum.
+digoxin|mg|0.25|0.25|Maintenance dosing; loading doses are separate and supervised.|Digoxin labelling maintenance range.
+amiodarone|mg|400|400|Maintenance 200 mg daily after loading.|Amiodarone labelling maintenance range.
+simvastatin|mg|40|80|80 mg only if started at a lower dose and monitored.|Simvastatin labelling maximum.
+atorvastatin|mg|80|80|Once daily.|Atorvastatin labelling maximum.
+metformin|mg|1000|3000|Titrate slowly; 2550 mg is the usual ceiling for the immediate-release form.|Metformin labelling maximum.
+glimepiride|mg|8|8|Once daily with breakfast.|Glimepiride labelling maximum.
+levothyroxine|mcg|200|200|Titrate on TSH; the ceiling depends on the indication.|Levothyroxine labelling range.
+sertraline|mg|200|200|Once daily.|Sertraline labelling maximum.
+fluoxetine|mg|80|80|Once daily.|Fluoxetine labelling maximum.
+citalopram|mg|40|40|Maximum 20 mg daily above 60 years, and lower in hepatic impairment.|Citalopram labelling QT-related dose limits.
+amitriptyline|mg|150|150|Three divided doses or a single night dose.|Amitriptyline labelling maximum.
+carbamazepine|mg|400|1600|Titrate slowly; levels guide the dose.|Carbamazepine labelling maximum.
+allopurinol|mg|300|800|Start low and titrate to urate.|Allopurinol labelling maximum.
+azathioprine|mg|200|300|Dose by weight; check TPMT status.|Azathioprine labelling range.
+lithium|mg|600|1800|Level-guided dosing; the daily total is split.|Lithium labelling range.
+prednisolone|mg|60|60|Higher doses only for specific indications and short courses.|Prednisolone labelling range.
+sildenafil|mg|100|100|Once daily.|Sildenafil labelling maximum.
+omeprazole|mg|40|40|Once daily before food.|Omeprazole labelling maximum.
+pantoprazole|mg|80|80|Twice daily at the top of the range.|Pantoprazole labelling maximum.
+amoxicillin|mg|1000|3000|Three divided doses.|Amoxicillin labelling maximum.
+amoxicillin_clavulanate|mg|1000|3000|Doses expressed as the amoxicillin component.|Amoxicillin-clavulanate labelling maximum.
+cephalexin|mg|1000|4000|Four divided doses.|Cephalexin labelling maximum.
+azithromycin|mg|500|500|Once daily for 3 days, or a single 1 g dose.|Azithromycin labelling maximum.
+clarithromycin|mg|500|1000|Twice daily.|Clarithromycin labelling maximum.
+ciprofloxacin|mg|750|1500|Twice daily.|Ciprofloxacin labelling maximum.
+levofloxacin|mg|750|750|Once daily.|Levofloxacin labelling maximum.
+metronidazole|mg|800|2000|Three divided doses.|Metronidazole labelling maximum.
