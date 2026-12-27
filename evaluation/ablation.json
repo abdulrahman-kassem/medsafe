@@ -27,7 +27,7 @@
   "strength_absent_pct": 100.0,
   "freq_produced": 68,
   "build": "/tmp/abl/postfix_shipped",
-  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "parquet": "test.parquet",
   "ids_file": null,
   "frequency": {
    "labelled": 66,
@@ -79,7 +79,7 @@
   "strength_absent_pct": 100.0,
   "freq_produced": 68,
   "build": "/tmp/abl/revert_decimal",
-  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "parquet": "test.parquet",
   "ids_file": null,
   "frequency": {
    "labelled": 66,
@@ -131,7 +131,7 @@
   "strength_absent_pct": 100.0,
   "freq_produced": 60,
   "build": "/tmp/abl/revert_bare_daily",
-  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "parquet": "test.parquet",
   "ids_file": null,
   "frequency": {
    "labelled": 66,
@@ -231,7 +231,7 @@
   "strength_absent_pct": 100.0,
   "freq_produced": 65,
   "build": "/tmp/abl/revert_night_word",
-  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "parquet": "test.parquet",
   "ids_file": null,
   "frequency": {
    "labelled": 66,
@@ -289,7 +289,7 @@
   "strength_absent_pct": 100.0,
   "freq_produced": 66,
   "build": "/tmp/abl/revert_weekly",
-  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "parquet": "test.parquet",
   "ids_file": null,
   "frequency": {
    "labelled": 66,
@@ -353,7 +353,7 @@
   "strength_absent_pct": 100.0,
   "freq_produced": 68,
   "build": "/tmp/abl/add_daily_before_night",
-  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "parquet": "test.parquet",
   "ids_file": null,
   "frequency": {
    "labelled": 66,
@@ -399,7 +399,7 @@
   "strength_absent_pct": 100.0,
   "freq_produced": 55,
   "build": "/tmp/abl/revert_all_four",
-  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "parquet": "test.parquet",
   "ids_file": null,
   "frequency": {
    "labelled": 66,

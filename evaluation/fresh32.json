@@ -26,7 +26,7 @@
   "strength_absent_pct": 100.0,
   "freq_produced": 61,
   "build": "frozen/build",
-  "parquet": "/workspace/medsafe-eval/train.parquet",
+  "parquet": "train.parquet",
   "ids_file": "out/fresh32_ids.txt"
  },
  "rows": [

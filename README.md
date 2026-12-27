@@ -18,9 +18,9 @@ published pharmacology. They are not a licensed interaction database and are not
 
 ---
 
-**Licences and data attribution.** The evaluation text derived from the rx-pages dataset is
-CC BY-NC-SA 4.0; the code has no licence chosen yet. The demo patients are synthetic. See
-[`NOTICE.md`](NOTICE.md).
+**Licences and data attribution.** The code is MIT (`LICENSE`). The evaluation text derived from the
+rx-pages dataset is CC BY-NC-SA 4.0, non-commercial and share-alike, and is listed file by file in
+[`NOTICE.md`](NOTICE.md). The demo patients are synthetic.
 
 ---
 

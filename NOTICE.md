@@ -5,8 +5,11 @@ This repository contains two different kinds of material, under two different se
 ## 1. The code
 
 The Python application (`medsafe/`), the harness (`evaluation/`), the tests (`tests/`) and the rule
-files in `data/` were written by the author. **No licence has been chosen for them yet.** Until the
-author adds one, the default is all rights reserved: the code is public to read, not to reuse.
+files in `data/` were written by the author and are released under the **MIT licence** (see
+`LICENSE`): use, modify and redistribute them freely, keeping the copyright notice.
+
+The MIT licence does **not** extend to the rx-pages-derived files in section 2 below. Those are
+CC BY-NC-SA 4.0: non-commercial, share-alike, attribution kept. One repository, two sets of terms.
 
 ## 2. Text derived from rx-pages
 

@@ -27,7 +27,7 @@
   "strength_absent_pct": 100.0,
   "freq_produced": 68,
   "build": "frozen/build",
-  "parquet": "/workspace/medsafe-eval/test.parquet",
+  "parquet": "test.parquet",
   "ids_file": null
  },
  "rows": [

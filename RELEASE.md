@@ -28,8 +28,8 @@ Reproduce the held-out draw and its numbers:
 The rx-pages parquet files are not redistributed here; they are public at
 https://huggingface.co/datasets/CreativeGeek/rx-pages under CC BY-NC-SA 4.0.
 
-Licences: the evaluation text derived from rx-pages is CC BY-NC-SA 4.0, the code has no licence
-chosen yet, and the demo patients are synthetic. See `NOTICE.md`.
+Licences: the code is MIT (`LICENSE`); the evaluation text derived from rx-pages is CC BY-NC-SA 4.0,
+listed file by file in `NOTICE.md`; the demo patients are synthetic.
 
 The Egyptian Drug Database CSV (`edd.csv`, CC0-1.0) is public and not redistributed either;
 point `EDD_CSV` at it for `item3_classify.py` and pass `--source` to `tools/build_brands.py`.
