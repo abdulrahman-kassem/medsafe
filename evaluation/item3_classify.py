@@ -24,15 +24,27 @@ from __future__ import annotations
 
 import csv
 import difflib
+import os
 import json
 import re
 import sys
 from collections import Counter, defaultdict
 
-ROOT = "/workspace/medsafe-paper/revision"
-EDD = ROOT + "/edd.csv"
-BRANDS = ROOT + "/frozen/build/data/brands.csv"
-DRUGS = ROOT + "/frozen/build/data/drugs.csv"
+def _first(*paths):
+    for q in paths:
+        if os.path.exists(q):
+            return q
+    return paths[-1]
+
+
+ROOT = os.environ.get("REV_BASE") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# The Egyptian Drug Database is public (CC0-1.0) and not redistributed here.
+EDD = os.environ.get("EDD_CSV") or _first(
+    os.path.join(ROOT, "edd.csv"), "/workspace/medsafe-paper/revision/edd.csv")
+BRANDS = _first(os.path.join(ROOT, "data", "brands.csv"),
+                os.path.join(ROOT, "frozen", "build", "data", "brands.csv"))
+DRUGS = _first(os.path.join(ROOT, "data", "drugs.csv"),
+               os.path.join(ROOT, "frozen", "build", "data", "drugs.csv"))
 
 STOP = {"tab", "tabs", "cap", "caps", "f", "c", "susp", "syr", "syrup", "amp", "vial",
         "supp", "cream", "oint", "gel", "sol", "sol.", "drops", "ml", "mg", "gm", "g",

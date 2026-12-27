@@ -31,6 +31,9 @@ https://huggingface.co/datasets/CreativeGeek/rx-pages under CC BY-NC-SA 4.0.
 Licences: the evaluation text derived from rx-pages is CC BY-NC-SA 4.0, the code has no licence
 chosen yet, and the demo patients are synthetic. See `NOTICE.md`.
 
+The Egyptian Drug Database CSV (`edd.csv`, CC0-1.0) is public and not redistributed either;
+point `EDD_CSV` at it for `item3_classify.py` and pass `--source` to `tools/build_brands.py`.
+
 Not in this tree: the .docx/.pdf manuscript sources, and the two judging sheets,
 which ship with the manuscript as supplementary files.
 
