@@ -6,7 +6,9 @@ Everything here is computed from the shipped artefacts only:
   gold_freq.py           the author's 66 hand labels for the development split
 """
 import importlib.util
+import os
 import json
+import math
 import random
 import sys
 from collections import Counter
@@ -15,7 +17,10 @@ BASE = "/workspace/medsafe-paper/revision"
 sys.path.insert(0, BASE + "/scripts")
 import freq_rule  # noqa: E402
 
-spec = importlib.util.spec_from_file_location("gf", "/workspace/medsafe-eval/gold_freq.py")
+_GOLD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gold_freq.py")
+if not os.path.exists(_GOLD):
+    _GOLD = "/workspace/medsafe-eval/gold_freq.py"
+spec = importlib.util.spec_from_file_location("gf", _GOLD)
 gf = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(gf)
 
@@ -73,6 +78,17 @@ def pct_ci(values, lo=2.5, hi=97.5):
         f, c = int(k), min(int(k) + 1, len(v) - 1)
         return v[f] + (v[c] - v[f]) * (k - f)
     return [round(q(lo), 4), round(q(hi), 4)]
+
+
+def wilson(k, n, z=1.959964):
+    """Wilson score interval for a proportion, in percent. Assumes independent items."""
+    if not n:
+        return [None, None]
+    p = k / n
+    d = 1 + z * z / n
+    c = (p + z * z / (2 * n)) / d
+    h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
+    return [round(100 * max(0.0, c - h), 1), round(100 * min(1.0, c + h), 1)]
 
 
 def cluster_bootstrap(rows, stat_fn, reps=10000, seed=20261227):
@@ -187,6 +203,10 @@ def report(name, rows, gold, time_clause):
     ):
         ci[key + "_pct"], reps = cluster_bootstrap(rows, lambda idx, n=num, d=den: ratio(rows, idx, n, d))
     labels_a = rule_labels(rows, False)[0]
+    res["freq_a"] = {"rule": "A (count, interval only)", "labelled": len(labels_a),
+                     "score": {k: v for k, v in score(rows, labels_a).items() if k != "errors"}}
+    res["wilson_pct"] = {key: wilson(res[key]["n"], res[key]["d"])
+                         for key in ("resolved", "flagged", "strength", "strength_raw", "form", "absent")}
     ci["freq_f1_ruleB"] = cluster_bootstrap(rows, lambda idx: f1_stat(rows, idx, labels))[0]
     ci["freq_f1_ruleA"] = cluster_bootstrap(rows, lambda idx: f1_stat(rows, idx, labels_a))[0]
     res["ci95_cluster_bootstrap"] = ci
@@ -222,11 +242,30 @@ def main():
         "ruleA_labelled": len(labA),
         "ruleB_labelled": len(labB),
         "ruleA_extra_labels": sorted(set(labA) - set(GOLD)),
+        "ci95_cluster_bootstrap": {
+            "f1_all_66": cluster_bootstrap(test, lambda idx: f1_stat(test, idx, GOLD))[0],
+            "f1_62": cluster_bootstrap(
+                test, lambda idx: f1_stat(test, idx, {i: v for i, v in GOLD.items()
+                                                      if i not in night}))[0],
+        },
     }
+    t, f = out["test"], out["fresh100"]
     out["flag_reasons_test"] = Counter(
         ("no catalogue match" if not r["drug_id"] else
          "no dose found in the line" if "no dose" in (r["review_note"] or "") else
          "approximate/generic match") for r in test if r["review"])
+
+    hl = out["hand_labels"]
+    out["deltas"] = {
+        "dev_f1_all66_vs_62": round(hl["score_all_66"]["f1"] - hl["score_without_night_62"]["f1"], 4),
+        "dev_f1_all66": hl["score_all_66"]["f1"],
+        "dev_f1_62": hl["score_without_night_62"]["f1"],
+        "fresh_f1_ruleB": f["freq"]["score"]["f1"],
+        "fresh_f1_ruleA": f["freq_a"]["score"]["f1"],
+        "fresh_f1_ruleB_vs_A": round(f["freq"]["score"]["f1"] - f["freq_a"]["score"]["f1"], 4),
+        "fresh_ruleA_labelled": f["freq_a"]["labelled"],
+        "fresh_ruleA_correct": f["freq_a"]["score"]["correct"],
+    }
 
     json.dump(out, open(BASE + "/out/rev3_analysis.json", "w"), ensure_ascii=False, indent=1)
     print(json.dumps({k: v for k, v in out.items() if k != "hand_labels"}, indent=1, ensure_ascii=False)[:3000])

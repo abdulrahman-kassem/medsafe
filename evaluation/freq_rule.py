@@ -118,7 +118,11 @@ def score(rows, gold_map, equiv=None):
 def load_equiv():
     """The extractor's interval wording is the same instruction as a count."""
     import importlib.util
-    spec = importlib.util.spec_from_file_location("gf", "/workspace/medsafe-eval/gold_freq.py")
+    import os
+    _GOLD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gold_freq.py")
+    if not os.path.exists(_GOLD):
+        _GOLD = "/workspace/medsafe-eval/gold_freq.py"
+    spec = importlib.util.spec_from_file_location("gf", _GOLD)
     gf = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(gf)
     return gf.EQUIV

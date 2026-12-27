@@ -22,8 +22,13 @@ import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FROZEN = os.path.join(ROOT, "frozen", "build")
-OUT = os.path.join(ROOT, "out")
+# In the release tree the repository root is itself the frozen build; during
+# development the build sat in a separate frozen/build directory.
+FROZEN = os.environ.get("FROZEN_BUILD") or (
+    os.path.join(ROOT, "frozen", "build") if os.path.isdir(os.path.join(ROOT, "frozen", "build"))
+    else ROOT)
+OUT = os.environ.get("ABLATE_OUT") or os.path.join(ROOT, "out")
+PARQUET = os.environ.get("RX_PARQUET", "/workspace/medsafe-eval/test.parquet")
 WORK = "/tmp/abl"
 
 ATNIGHT = ('    (re.compile(r"قبل\\s*النوم|عند\\s*النوم|بالليل|\\bليلا\\b|\\bhs\\b|\\bat night\\b"), "at night"),')
@@ -69,7 +74,10 @@ def build_variant(name, subs):
 
 
 def freq_scores(rows):
-    spec = importlib.util.spec_from_file_location("gf", "/workspace/medsafe-eval/gold_freq.py")
+    _GOLD = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gold_freq.py")
+    if not os.path.exists(_GOLD):
+        _GOLD = "/workspace/medsafe-eval/gold_freq.py"
+    spec = importlib.util.spec_from_file_location("gf", _GOLD)
     gf = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(gf)
     tp = fp = fn = 0
@@ -97,8 +105,11 @@ def main():
     for name, subs in PATCHES.items():
         d = build_variant(name, subs)
         out = os.path.join(OUT, "ablation_%s.json" % name)
-        subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "evalrun.py"),
-                        "--build", d, "--parquet", "/workspace/medsafe-eval/test.parquet",
+        _eval = os.path.join(ROOT, "evaluation", "evalrun.py")
+        if not os.path.exists(_eval):
+            _eval = os.path.join(ROOT, "scripts", "evalrun.py")
+        subprocess.run([sys.executable, _eval,
+                        "--build", d, "--parquet", PARQUET,
                         "--out", out], check=True, capture_output=True)
         payload = json.load(open(out))
         m = payload["metrics"]
