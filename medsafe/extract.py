@@ -40,10 +40,10 @@ FREQUENCY_PATTERNS = [
     (re.compile(r"مرتين(?:\s*(?:في\s*)?(?:اليوم|يوميا))?|\b(?:bd|bid|twice daily|two times daily)\b"), "twice daily"),
     (re.compile(r"(?:3|تلات|ثلاث|تلاته|ثلاثه)\s*مرات|\b(?:tds|tid|three times daily)\b"), "three times daily"),
     (re.compile(r"(?:4|اربع|اربعه)\s*مرات|\b(?:qid|qds|four times daily)\b"), "four times daily"),
+    (re.compile(r"مره\s*(?:في\s*)?(?:اليوم|يوميا)|مره\s*واحده|\bيوميا\b|\b(?:od|qd|once daily|once a day|daily|nocte)\b"), "once daily"),
     (re.compile(r"قبل\s*النوم|عند\s*النوم|بالليل|\bليلا\b|\bhs\b|\bat night\b"), "at night"),
     (re.compile(r"عند\s*(?:اللزوم|الحاجه)|حسب\s*اللزوم|لو\s*احتاج|\b(?:prn|sos|as needed)\b"), "as needed"),
     (re.compile(r"(?:مره|كل)\s*(?:في\s*)?(?:ال)?اسبوع|اسبوعيا|\b(?:once weekly|weekly)\b"), "once weekly"),
-    (re.compile(r"مره\s*(?:في\s*)?(?:اليوم|يوميا)|مره\s*واحده|\bيوميا\b|\b(?:od|qd|once daily|once a day|daily|nocte)\b"), "once daily"),
 ]
 HOURS_TO_FREQ = {4: "four times daily", 6: "four times daily", 8: "three times daily",
                  12: "twice daily", 24: "once daily"}
