@@ -24,6 +24,20 @@ rx-pages dataset is CC BY-NC-SA 4.0, non-commercial and share-alike, and is list
 
 ---
 
+## The paper
+
+The manuscript this repository supports:
+
+> KassemRx: an Arabic-first, explainable medication-safety workbench built on an Egyptian brand lexicon
+
+Abdulrahman Ahmed Mohamed, Delta University for Science and Technology, 2026.
+
+- The paper: [`paper_clean.pdf`](paper_clean.pdf)
+- Preprint record (Zenodo): https://zenodo.org/records/25754425
+- Concept DOI, which always resolves to the latest version: [10.5281/zenodo.25753905](https://doi.org/10.5281/zenodo.25753905)
+
+---
+
 ## The Arabic chat (مساعد الصيدلي)
 
 `/chat` is a conversation window in front of the same engine. The pharmacist
